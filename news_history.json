@@ -1,5 +1,355 @@
 [
   {
+    "title": "キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは",
+    "link": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+    "source": "ITmedia ビジネス",
+    "published": "Mon, 30 Nov 2026 12:00:00 +0900",
+    "summary": "キオクシアは11月26日、NVIDIAと手を組んで「AIシステムが抱える課題」の解決に取り組むと発表した。キオクシアの高性能SSDをどう生かそうとしているのか。",
+    "image": "https://image.itmedia.co.jp/business/articles/2611/30/cover_news053.jpg",
+    "fetched_at": "2026-11-30 20:58:51",
+    "ja_summary": "・キオクシアとNVIDIAがAI開発で提携\n・高性能SSDを活用し、AIシステムのボトルネックであるデータ転送や処理速度の課題を解消\n・AIインフラの効率化と次世代ストレージ技術の確立を目指す"
+  },
+  {
+    "title": "ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁",
+    "link": "https://www.itmedia.co.jp/business/articles/2611/27/news018.html",
+    "source": "ITmedia ビジネス",
+    "published": "Fri, 27 Nov 2026 07:00:00 +0900",
+    "summary": "ひろぎんホールディングスは、融資の推薦理由などをまとめる「副申書」の下書きをAIで作成する仕組みを内製した。ところが、このAIは社内でほとんど活用されていないという。なぜ業務特化型AIは現場に浸透しないのか。",
+    "image": "https://image.itmedia.co.jp/business/articles/2611/27/cover_news018.jpg",
+    "fetched_at": "2026-11-30 20:58:52",
+    "ja_summary": "・ひろぎんHDが業務特化型AIを内製したが、現場で全く活用されていない。\n・汎用的なChatGPTは使われる一方で、内製ツールは定着しないというギャップが発生。\n・技術の問題以上に、業務プロセスや企業文化がAI導入の壁となっている。"
+  },
+  {
+    "title": "［独自］日販、アンソロピックへ書籍在庫リストも提供　説明に食い違い (AIディスラプション)",
+    "link": "https://business.nikkei.com/atcl/gen/19/00845/113000022/",
+    "source": "日経ビジネス 最新",
+    "published": "",
+    "summary": "取次大手の日本出版販売（以下日販）が人工知能（AI）開発の米アンソロピックへ書籍販売を行っていた問題で、書籍の在庫リストをアンソロピックへ提供していたことが日経ビジネスの調べで分かった。同社は、出版各社の業界団体、日本書籍出版協会（書協）に対し「すべてアンソロピック側のリストに基づいて出荷した」と答えるものの、実態は異なる。販売に加えて選書にも関与していたとみられる。",
+    "image": "https://business.nikkei.com/atcl/gen/19/00845/113000022/fb.jpg",
+    "fetched_at": "2026-11-30 20:58:55",
+    "ja_summary": "・日販がAI開発の米アンソロピックへ書籍在庫リストを提供し、選書にも関与していたことが判明。\n・出版社側の団体に対し「相手の指定通りに出荷した」と説明していたが、実態が食い違っている。\n・AI学習への利用を巡る無断提供問題に加え、日販の説明責任が問われる事態となっている。"
+  },
+  {
+    "title": "［徹底予測］AI時代の電力制約、データ拠点分散×高速通信に活路　東電HD岡本氏 (徹底予測2027)",
+    "link": "https://business.nikkei.com/atcl/gen/19/00951/113000015/",
+    "source": "日経ビジネス 最新",
+    "published": "",
+    "summary": "2050年にかけてエネルギー産業に大きな変化をもたらす要因を、「5つのD」として17年に著書で示した人物がいる。東京電力ホールディングス（HD）の岡本浩・上席フェローだ。現実はどう推移したのか。そして人工知能（AI）の普及に伴ってデータセンターの電力需要が急増し「争奪戦」が激化する今、産業界にはどのような打ち手があるのか。業界当事者として変化を見つめてきた同氏に聞いた。",
+    "image": "https://business.nikkei.com/atcl/gen/19/00951/113000015/fb.jpg",
+    "fetched_at": "2026-11-30 20:58:56",
+    "ja_summary": "・AI普及によるデータセンターの電力需要急増で「電力争奪戦」が激化。\n・東電HDの岡本氏は、電力不足への対策としてデータ拠点の分散と通信の高速化を提言。\n・エネルギー産業が転換期を迎える中、インフラの最適化が今後の産業界の鍵となる。"
+  },
+  {
+    "title": "キーエンスは「説明のつかない現象」に着目して隠れたニーズを見つけ出す (キーエンス流「性弱説経営」)",
+    "link": "https://business.nikkei.com/atcl/seminar/21nv/00021/110500031/",
+    "source": "日経ビジネス 最新",
+    "published": "",
+    "summary": "書籍『キーエンス流性弱説経営』の著者による連載。今回は、仮説の検証を繰り返すことが成功への近道であるという話と、その手段としての生成AI（人工知能）活用について掘り下げる。",
+    "image": "https://business.nikkei.com/atcl/seminar/21nv/00021/110500031/fb.jpg",
+    "fetched_at": "2026-11-30 20:58:56",
+    "ja_summary": "・隠れたニーズ発見には「説明のつかない現象」への着目が重要である。\n・成功の近道は、仮説検証を高速で繰り返すことにある。\n・生成AIは、その仮説検証のサイクルを加速させる強力なツールとなる。"
+  },
+  {
+    "title": "グーグル、GeminiやAntigravity利用でのアカウント全体停止は「ない」と説明",
+    "link": "https://www.watch.impress.co.jp/docs/news/2160456.html",
+    "source": "Impress Watch",
+    "published": "",
+    "summary": "Googleは29日(米国時間)、コーディングエージェント「Google Antigravity」の利用で、Googleアカウントが「停止・無効化(BAN)」されることはないとの声明を発表した。あわせて、誤検知による停止については、改善に取り組む姿勢を示した。",
+    "image": "https://www.watch.impress.co.jp/img/ipw/list/2160/456/g01.jpg",
+    "fetched_at": "2026-11-30 20:59:04",
+    "ja_summary": "・Googleはコーディングエージェント「Antigravity」の利用でアカウントが停止されることはないと明言した。\n・誤検知によるアカウント停止が発生している現状に対し、改善に取り組む方針を示した。"
+  },
+  {
+    "title": "SUUMO、理想の家をAI生成する無料アプリ「おうちメーカー」",
+    "link": "https://www.watch.impress.co.jp/docs/news/2160392.html",
+    "source": "Impress Watch",
+    "published": "",
+    "summary": "リクルートは11月30日、理想の住まいの外観や内観、間取りのイメージをAIで立体的に作成できる無料アプリ「おうちメーカー by SUUMO」を提供開始した。対応OSはiOSのみ。",
+    "image": "https://www.watch.impress.co.jp/img/ipw/list/2160/392/01.jpg",
+    "fetched_at": "2026-11-30 20:59:05",
+    "ja_summary": "・リクルートがAIで理想の住宅イメージを3D生成できる無料アプリ「おうちメーカー」を公開。\n・外観・内観・間取りを直感的に作成可能。\n・現在はiOS版のみ対応。"
+  },
+  {
+    "title": "マイナポータルの偽サイトに誘導する詐欺メールに要注意--「電子証明書がまもなく失効」などと記載",
+    "link": "https://japan.cnet.com/article/35255610/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "デジタル庁は11月30日、同庁をかたり、マイナンバーカードの電子証明書がまもなく失効すると知らせる偽メールを確認したと発表した。メールのリンクは、マイナポータルを装った偽サイトに誘導する。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255610/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361688-file.jpg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361688-file.jpg",
+    "fetched_at": "2026-11-30 20:59:08",
+    "ja_summary": "・デジタル庁を装い、マイナポータルの偽サイトへ誘導する詐欺メールが確認された。\n・「電子証明書の有効期限」を口実に偽サイトへ誘導し、情報を盗み取ろうとする手口。\n・身に覚えのないメールのリンクは開かず、公式のマイナポータルから確認すること。"
+  },
+  {
+    "title": "小中学生の57％がYouTubeを1日1時間以上視聴　テレビ番組は40％",
+    "link": "https://japan.cnet.com/article/35255596/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "NTTドコモのモバイル社会研究所は11月30日、2025年の調査に回答した小中学生の57％がYouTubeを1日1時間以上視聴していたと発表した。テレビ番組を1日1時間以上見ていた割合は40％、Amazon Prime VideoやNetflixなどの動画配信サービスは20％だった。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255596/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361657-file.jpg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361657-file.jpg",
+    "fetched_at": "2026-11-30 20:59:08",
+    "ja_summary": "・小中学生のYouTube視聴時間は、1日1時間以上が57％と過半数を占める。\n・テレビ番組を1時間以上視聴する層は40％にとどまる。\n・動画配信サービス（Amazon Prime、Netflix等）は20％で、YouTubeが子供の主要な視聴コンテンツとなっている。"
+  },
+  {
+    "title": "au経由のNetflix、2027年6月に値上げ　ベーシックの単体契約は自動解約",
+    "link": "https://japan.cnet.com/article/35255592/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "KDDIと沖縄セルラーは11月30日、auとUQ mobile経由で個別に契約するNetflixの3プランを2027年6月1日に値上げし、「ベーシック」の個別契約は同月30日に自動解約すると発表した。NetflixやApple Musicがセットになった一部のau料金プランも、6月から月額料金やサービス内容が変わる。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255592/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1231992-file.jpg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1231992-file.jpg",
+    "fetched_at": "2026-11-30 20:59:08",
+    "ja_summary": "・KDDIは2027年6月1日付でau経由のNetflix利用料金を値上げする。\n・「ベーシック」プランの個別契約は2027年6月末で自動解約される。\n・セット料金プランも同時に改定されるため、利用者は見直しが必要。"
+  },
+  {
+    "title": "トランプ家支援の暗号資産「WLFI」が一晩で約50％急落",
+    "link": "https://japan.cnet.com/article/35255603/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "トランプ家が共同設立した暗号資産スタートアップWorld Liberty Financialのトークン「WLFI」が米国時間11月27日夜に急落し、一晩で約50％の価値を失った。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255603/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1301630-file.jpg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1301630-file.jpg",
+    "fetched_at": "2026-11-30 20:59:08",
+    "ja_summary": "・トランプ家が関与する暗号資産「WLFI」の価格が一晩で約50%急落した。\n・同資産はローンチ直後から期待を集めていたが、大きな価値の変動に見舞われた。"
+  },
+  {
+    "title": "JR6社、「マルス」で発券する切符をQR化　2031年春めど",
+    "link": "https://japan.cnet.com/article/35255598/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "JR旅客6社は11月30日、駅の窓口や指定席券売機などで販売する磁気式の乗車券や特急券を、2031年春をめどにQRコード付きの紙のきっぷへ切り替え始めると発表した。自動改札機では、きっぷのQRコードを読み取り部にかざして通る。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255598/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361661-file.jpg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361661-file.jpg",
+    "fetched_at": "2026-11-30 20:59:08",
+    "ja_summary": "・JR6社は2031年春をめどに、紙の乗車券をQRコード式へ切り替える。\n・駅の窓口や券売機で発券される磁気券が順次廃止される。\n・今後は改札機にQRコードをかざす方式へ移行する。"
+  },
+  {
+    "title": "熟練工の技をロボットへ。長野がフィジカルAIの「つくる・使う・育てる」拠点になり得る理由",
+    "link": "https://www.businessinsider.jp/article/2611-nagano-meta-mirai-2026/",
+    "source": "Business Insider Japan",
+    "published": "Mon, 30 Nov 2026 09:00:00 GMT",
+    "summary": "2026年11月6日に開催されたMeTA-Mirai カンファレンス 2026。善光寺周辺を舞台にAIやロボット技術を活用した地域課題の解決策が議論され、精密機械産業が集積する長野県がフィジカルAIの拠点となり得る可能性が示された。",
+    "image": "https://media.loom-app.com/loom/2026/11/30/bb48e69e-5626-4e5b-9bc3-d6da6a7e1ed9/original.png?w=1200",
+    "fetched_at": "2026-11-30 20:59:08",
+    "ja_summary": "・長野県が精密機械産業の集積地を活かし、フィジカルAI開発の主要拠点として浮上。\n・「MeTA-Mirai カンファレンス 2026」にて、熟練工の技術をロボットへ継承する可能性を議論。\n・AIとロボット技術の活用により、地域課題の解決と産業の高度化を目指す。"
+  },
+  {
+    "title": "AI破滅論者たちは、その「恐怖」に対してどう投資しているのか？",
+    "link": "https://www.businessinsider.jp/article/2611-ai-apocalypse-fears-changing-how-researchers-save-invest-retirement/",
+    "source": "Business Insider Japan",
+    "published": "Mon, 30 Nov 2026 03:00:00 GMT",
+    "summary": "AIの安全性を研究する専門家たちが、AIが今後数十年に人類を滅亡に追い込む可能性を恐れる中、退職、貯蓄、投資についてどのように考え直しているかを語りました。",
+    "image": "https://media.loom-app.com/loom/2026/11/27/0b63bbe0-a0b1-4845-a0f3-edc150f7f53c/original.jpg?w=1200",
+    "fetched_at": "2026-11-30 20:59:08",
+    "ja_summary": "AIの破滅を懸念する専門家は、長期的なリスクに備え、退職や投資計画を見直している。\n彼らはAIが人類滅亡をもたらすと信じ、その「恐怖」を現実的な資産形成に反映させている。\n将来への不安が、彼らの経済的な意思決定を大きく左右している。"
+  },
+  {
+    "title": "中国本土でアプリを配信するには？ App Store ConnectのAIGC申告とセキュリティ評価",
+    "link": "https://note.com/npaka/n/n41f7b42458eb",
+    "source": "note (npaka)",
+    "published": "Mon, 30 Nov 2026 11:32:19 +0900",
+    "summary": "<p id=\"d59e7904-ac4e-48d3-9621-bc36d414cbc1\" name=\"d59e7904-ac4e-48d3-9621-bc36d414cbc1\">中国本土のApp Storeで配信するアプリについて、どの機能が申告の対象になり、どんな書類が必要になるのかをまとめました。</p><br /><br /><a href=\"https://note.com/npaka/n/n41f7b42458eb\">続きをみる</a>",
+    "image": "https://assets.st-note.com/production/uploads/images/342653660/rectangle_large_type_2_07d487b4f3698c7bea18bbdccb1685b8.png?width=800",
+    "fetched_at": "2026-11-30 20:59:09",
+    "ja_summary": "・中国本土でアプリを配信するには「AIGC（生成AI）機能」の申告が必須。\n・必要な書類やセキュリティ評価の対象範囲を網羅的に整理。\n・中国特有の規制をクリアし、App Storeで公開するための実務ガイド。"
+  },
+  {
+    "title": "AIが暗号解読のうわさ 懸念広がる",
+    "link": "https://news.yahoo.co.jp/pickup/6604578?source=rss",
+    "source": "Yahoo!ニュース IT・科学",
+    "published": "Mon, 30 Nov 2026 08:54:52 GMT",
+    "summary": "",
+    "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/30/e1642a3f4e987b497b5a44f301715836ff1892913933fc50719c59cb7a3e900b.png",
+    "fetched_at": "2026-11-30 20:59:10",
+    "ja_summary": "・AIが既存の暗号技術を解読する能力を持つとの懸念が浮上\n・世界的な通信・金融セキュリティへの深刻な脅威となる可能性\n・専門家らは耐量子計算機暗号への早急な移行の重要性を指摘"
+  },
+  {
+    "title": "OpenAIがAppleを反訴 AI巡り対立",
+    "link": "https://news.yahoo.co.jp/pickup/6604317?source=rss",
+    "source": "Yahoo!ニュース IT・科学",
+    "published": "Sat, 28 Nov 2026 09:03:22 GMT",
+    "summary": "",
+    "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/28/9a90be864f3969375075335ecac6f4e603cf283856e0dda5c6fa353064f045d8.jpg",
+    "fetched_at": "2026-11-30 20:59:11",
+    "ja_summary": "OpenAIがAppleを相手取り、AI技術を巡る権利侵害で反訴。\n両社間でAI開発や商標利用に関する対立が激化している。\n提携関係から法廷闘争へと発展し、市場への影響が懸念される。"
+  },
+  {
+    "title": "開発現場に迫る「統制」の壁--GitLabが提唱するガバナンスと、NTTデータ・日立システムズの実践知",
+    "link": "https://japan.zdnet.com/article/35255605/",
+    "source": "ZDNET Japan",
+    "published": "",
+    "summary": "「Epic Tour Japan 2026」では、AIのスピードとエンタープライズに求められる統制（ガバナンス）をいかに両立させるかが最大の焦点となった。同イベントの基調講演でGitLabが示した次世代開発基盤のビジョンと、大規模・高セキュリティ領域で変革に挑むNTTデータおよび日立システムズの先進事例から、開発現場が向き合うべき本質的な課題をひもとく。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35255605/\"><img src=\"https://japan.zdnet.com/storage/2026/05/21/8e7e15f707c53bc6938fba86578c9c55/t/184/138/d/260521_engineer_as_1280_1083675766.jpg\" /></a>",
+    "image": "https://japan.zdnet.com/storage/2026/05/21/8e7e15f707c53bc6938fba86578c9c55/t/184/138/d/260521_engineer_as_1280_1083675766.jpg",
+    "fetched_at": "2026-11-30 20:59:12",
+    "ja_summary": "・開発現場において、AI活用によるスピード向上と企業に不可欠なガバナンス（統制）を両立させることが最優先課題となっている。\n・GitLabが次世代開発基盤のビジョンを提示し、NTTデータと日立システムズが大規模・高セキュリティ環境での実践事例を公開した。\n・高度な統制を維持しつつ、いかに効率的かつ安全な開発体制を構築するかが、今後の競争力を左右する。"
+  },
+  {
+    "title": "LPI-Japan、Linux技術者認定「LinuCレベル1/2」でAI時代に即した基礎知識を導入",
+    "link": "https://japan.zdnet.com/article/35255608/",
+    "source": "ZDNET Japan",
+    "published": "",
+    "summary": "LPI-Japanは「LinuCレベル1」「同レベル2」を改定し、新たに「バージョン11.0」を提供すると発表した。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35255608/\"><img src=\"https://japan.zdnet.com/storage/2025/09/30/e3d5360845f24894b778caaf811bdbc7/t/184/138/d/250930_engineer_as_1280_726498075.jpg\" /></a>",
+    "image": "https://japan.zdnet.com/storage/2025/09/30/e3d5360845f24894b778caaf811bdbc7/t/184/138/d/250930_engineer_as_1280_726498075.jpg",
+    "fetched_at": "2026-11-30 20:59:12",
+    "ja_summary": "・LPI-JapanがLinux技術者認定「LinuC」レベル1・2を刷新し、「バージョン11.0」を提供開始。\n・AI時代に求められるLinuxの基礎知識を新たに追加。\n・最新のIT技術トレンドに対応した試験内容へアップデート。"
+  },
+  {
+    "title": "三菱UFJ銀行、2万5000台超のPC基盤を刷新--VDIから従来型PCへ",
+    "link": "https://japan.zdnet.com/article/35255606/",
+    "source": "ZDNET Japan",
+    "published": "",
+    "summary": "デル・テクノロジーズは、三菱UFJ銀行がデジタルトランスフォーメーション（DX）とAIトランスフォーメーション（AX）推進に向けた次世代PC基盤を、デルの法人向け製品群を活用して構築したと発表した。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35255606/\"><img src=\"https://japan.zdnet.com/storage/2026/06/01/9bd0571877ac1f80789f507515f2c07e/t/184/138/d/260601_office_as_1280_1842511410.jpg\" /></a>",
+    "image": "https://japan.zdnet.com/storage/2026/06/01/9bd0571877ac1f80789f507515f2c07e/t/184/138/d/260601_office_as_1280_1842511410.jpg",
+    "fetched_at": "2026-11-30 20:59:12",
+    "ja_summary": "三菱UFJ銀行がDX・AX推進のため、全行で2万5000台以上のPC環境を刷新した。\n仮想デスクトップ（VDI）から最新の物理PC環境へ回帰し、利便性と処理性能を向上させる。\nデル・テクノロジーズの法人向け製品を採用し、次世代の業務基盤を構築した。"
+  },
+  {
+    "title": "北朝鮮初のAIチャットボット『知恵の泉』発表。政治的質問NG、問題生じれば「ユーザーに全責任」",
+    "link": "https://www.techno-edge.net/article/2026/11/30/5852.html",
+    "source": "TechnoEdge",
+    "published": "Mon, 30 Nov 2026 17:30:03 +0900",
+    "summary": "このAIチャットボットは2026年10月下旬に平壌で開かれた「全国IT成果展覧会」で発表されました。米シンクタンクの38 Northは、レポートでこれが北朝鮮が自国で打ち出した初のAIチャットボットだと記しています。",
+    "image": "https://www.techno-edge.net/imgs/rss/36072.jpg",
+    "fetched_at": "2026-11-30 20:59:14",
+    "ja_summary": "・北朝鮮が初の国産AIチャットボット「知恵の泉」を発表。\n・政治的質問は禁止されており、問題発生時はユーザーが全責任を負う規約。\n・平壌のIT展覧会で公開され、同国のAI技術開発の進展が注目されている。"
+  },
+  {
+    "title": "日本企業の65％「AIの運用コストは若手エンジニアの採用と同等以上」　リスク管理の外部依存は11カ国で最高、ランスタッド調査",
+    "link": "https://www.techno-edge.net/article/2026/11/30/5849.html",
+    "source": "TechnoEdge",
+    "published": "Mon, 30 Nov 2026 16:43:02 +0900",
+    "summary": "ランスタッドが11カ国の企業幹部1100人を調査し、日本企業の65％がAIツールの運用コストを若手エンジニアの採用コストと同等以上と回答しました。AIのリスク管理を外部に委託する比率は日本が70％で、11カ国中で最高です。",
+    "image": "https://www.techno-edge.net/imgs/rss/36066.png",
+    "fetched_at": "2026-11-30 20:59:14",
+    "ja_summary": "・日本企業の65％がAI運用コストを若手採用費と同等以上と認識\n・AIのリスク管理を外部委託する割合が70％で11カ国中最多\n・AI活用にかかる費用負担と管理体制の外部依存が浮き彫りに"
+  },
+  {
+    "title": "AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の開催情報と資料を掲載しました",
+    "link": "https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e",
+    "source": "デジタル庁",
+    "published": "Mon, 30 Nov 2026 15:00:00 +0900",
+    "summary": "",
+    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+    "fetched_at": "2026-11-30 20:59:14",
+    "ja_summary": "・国交省がAI時代の自動運転車の社会的ルールについて検討する会議（第7回）の開催情報と資料を公開。\n・自動運転技術の進展に伴う法整備や社会受容性を高めるための指針を議論。\n・会議の詳細は公式サイトにて閲覧・確認が可能。"
+  },
+  {
+    "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+    "link": "https://zenn.dev/watany/articles/c71f53f8c99002",
+    "source": "Zenn Trends",
+    "published": "Mon, 30 Nov 2026 02:52:33 GMT",
+    "summary": "去年のこれに引き続き、アドベントカレンダー0日目です。 AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで愚痴るのが関の山で、それ以上に言及の具体性を高めた途端「初心者を暖かく見守ろう」「指摘すると萎縮して裾野が伸びない」「やることが尊いのに水を差すなどあり得ない」と怒られてしまう。 今回書くテーマはLLM時代にありふれたトピックだ。″登壇・プレゼンにおいて、LLMを初心者に使わせていいのか...",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--jHIjiVk---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520Slop%25E7%2599%25BB%25E5%25A3%2587%25E3%2582%2592%25E3%2580%2581%25E6%25B8%25A9%25E3%2581%258B%25E3%2581%258F%25E8%25A6%258B%25E5%25AE%2588%25E3%2582%258B%25E3%2581%25A8%25E7%258A%25B6%25E6%25B3%2581%25E3%2581%258C%25E8%2589%25AF%25E3%2581%258F%25E3%2581%25AA%25E3%2582%258B%25E3%2581%25AE%25E3%2581%25A0%25E3%2582%258D%25E3%2581%2586%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:watany%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJiYjJiYTdkZjkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "fetched_at": "2026-11-30 20:59:20",
+    "ja_summary": "AI生成物の質を巡る議論がタブー視され、批判が「初心者への配慮」の名の下に抑圧される現状に疑問を呈する。\n登壇やプレゼンにおけるAIの安易な活用が及ぼす影響と、適切な指摘のあり方を改めて問う。\n「温かく見守る」という同調圧力が、結果としてアウトプットの質を低下させている可能性を指摘する。"
+  },
+  {
+    "title": "Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった",
+    "link": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
+    "source": "Zenn Trends",
+    "published": "Mon, 30 Nov 2026 02:30:05 GMT",
+    "summary": "Claude Code に設計の相談や調査を頼むと、長い回答が返ってくる。 読んでも、結局何が言いたいのか分からないことが多かった。 そのたびに「わからない」「どういうこと？」と返していて、9月は自分の発言1,000回のうち38回がそれだった。 この2か月、読みやすくしようといろいろ試した。 経緯を知らない別の AI に先に読ませる。AI の日本語を推敲するスキルを通す。文字数を減らす決まりを入れる。 いちばん手応えがあったのは、そのどれでもなかった。 Claude の下書きを自分で直して、「どこが違う？」と Claude に聞くことだった。 Claude の回答に「わからない」「どうい...",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--SGm0c4XL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AE%25E5%259B%259E%25E7%25AD%2594%25E3%2581%258C%25E5%2588%2586%25E3%2581%258B%25E3%2582%2589%25E3%2581%25AA%25E3%2581%2584%25E5%2595%258F%25E9%25A1%258C%25E3%2580%2581%25E6%2589%258B%25E5%25BF%259C%25E3%2581%2588%25E3%2581%258C%25E3%2581%2582%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25AE%25E3%2581%25AF%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25A7%25E7%259B%25B4%25E3%2581%2597%25E3%2581%25A6%25E3%2580%258C%25E3%2581%25A9%25E3%2581%2593%25E3%2581%258C%25E9%2581%2595%25E3%2581%2586%25EF%25BC%259F%25E3%2580%258D%25E3%2581%25A8%25E8%2581%259E%25E3%2581%258F%25E3%2581%2593%25E3%2581%25A8%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:bik%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U0ZGE2N2U3OWYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Nexta%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E5NjU1MTIwMzUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "fetched_at": "2026-11-30 20:59:20",
+    "ja_summary": "Claude Codeの回答が分かりにくい際は、自分で内容を修正した上で「どこが違うか」を本人に問い直す手法が最も効果的である。\n不要な情報を削る工夫や他AIによる推敲よりも、直接的な比較と対話を行うことで理解が深まる。"
+  },
+  {
+    "title": "はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用",
+    "link": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
+    "source": "Zenn Trends",
+    "published": "Mon, 30 Nov 2026 01:41:52 GMT",
+    "summary": "LLM の API を機能に組み込むこと自体は、呼ぶだけなら難しくありません。ただ、本番に出すとなると、個人情報の扱いや運用など、実際にどこへ注意を払えばよいのかは、やってみるまで見えにくいのではないでしょうか。私たちもそうでした。 私たちのチームは今回、初めて LLM の API を本番の機能に組み込むことになりました。規模は小さい機能ですが、作る前に決めておくことはいくつかありました。この記事では、そのなかから次の 2 つを取り上げます。 AI に渡す個人情報をどう減らすか 運用で何が起こりうるか、どう備えるか それぞれについて、どう決めたかを書きます。同じように初めて LLM の ...",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--4uOKPAqm--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%25AF%25E3%2581%2598%25E3%2582%2581%25E3%2581%25A6%2520LLM%2520%25E3%2581%25AE%2520API%2520%25E3%2582%2592%25E6%259C%25AC%25E7%2595%25AA%25E3%2581%25AE%25E6%25A9%259F%25E8%2583%25BD%25E3%2581%25AB%25E7%25B5%2584%25E3%2581%25BF%25E8%25BE%25BC%25E3%2582%2593%25E3%2581%25A0%25E3%2581%25A8%25E3%2581%258D%25E3%2581%25AE%25E8%25A6%259A%25E3%2581%2588%25E6%259B%25B8%25E3%2581%258D%2520%25E2%2580%2595%2520%25E5%2580%258B%25E4%25BA%25BA%25E6%2583%2585%25E5%25A0%25B1%25E3%2581%25A8%25E9%2581%258B%25E7%2594%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Daiki%2520Yanagisawa%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q3MzM5NTFkZmMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:nextbeat%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTFljckVINlFELXRWaDVvX3BPLWlfc18tVEdidE1WbEpHRW82UjBjODAtZWhzN05RPXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "fetched_at": "2026-11-30 20:59:21",
+    "ja_summary": "・LLMのAPIを本番環境へ導入する際、注意すべき重要事項を解説。\n・AIへ渡す個人情報を最小化するための対策を提示。\n・運用上のリスクを想定し、発生しうるトラブルへの備え方を共有。"
+  },
+  {
+    "title": "AI 時代のオンボーディング",
+    "link": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+    "source": "Zenn Trends",
+    "published": "Mon, 30 Nov 2026 01:00:07 GMT",
+    "summary": "こんにちは！11 月に join した @kimukei です。 AI のおかげで、新しい分野や仕組みを学ぶハードルがかなり下がりました。これは新しいチームに入ったときのオンボーディングにもそのまま当てはまると思っていて、せっかくなら AI 時代ならではの進め方を試してみたいと考えました。 そこで今回は、オンボーディングの時間を「説明を聞くだけの場」ではなく「理解のすり合わせの場」にするために、私が実際に試してみた進め方を紹介します！ こんな感じでやってみました↓ 自分の認知特性に合う概要教材を AI で作り、「未知の未知」を「既知の未知」にする（事前テスト効果を使うための下準備） 情報...",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--H-tGkCBN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AE%25E3%2582%25AA%25E3%2583%25B3%25E3%2583%259C%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%258D%25E3%2582%2580%25E3%2581%25A1%25E3%2582%2583%25E3%2582%2593%25E3%2580%2582%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRiOGMxZmU1MDUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_40%2Cl_default:og-publication-connect-mark-v1_hx1oxd%2Cw_40%2Cx_214%2Cy_155/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:DRESS%2520CODE%2520TECH%2520BLOG%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2pycUhfT1lzS3ROM2x0bXkwZkMyTHVzOVJVUmtBTUdVQmlxNFJuUGc9czI1MC1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "fetched_at": "2026-11-30 20:59:21",
+    "ja_summary": "・新入社員のオンボーディングにAIを活用し、学習効率を最大化する手法を提案。\n・AIで自分に最適な教材を作成し、「未知の未知」を「既知の未知」に変換して事前準備。\n・説明を受ける時間を減らし、AI活用により「相互理解のすり合わせ」に特化した場へ転換。"
+  },
+  {
+    "title": "ITエンジニア採用広報入門",
+    "link": "https://zenn.dev/tbpgr/books/5c603f123db36d",
+    "source": "Zenn Trends",
+    "published": "Sun, 29 Nov 2026 22:20:36 GMT",
+    "summary": "本書は、ITエンジニアの採用広報を立ち上げ、継続的に機能する仕組みへと育てていくための実践的なガイドです。\n\n採用広報は、ITエンジニア採用における認知拡大や魅力づけだけでなく、組織の実態を正しく伝えて入社後のミスマッチを防ぐうえでも重要な役割を担います。一方で、兼任や少人数体制によるリソース不足や、現場の巻き込みの難しさ、単発の発信に留まり採用活動や組織づくりと分断されてしまうといった課題も少なくありません。\n本書では、ミッション定義やターゲット設計から、発信基盤・社内情報基盤の構築、各種施策の実践に至るまでの全体像を体系化しています。組織開発・採用広報・採用の3領域を連動させる視点や生成AIを活用した省力化手法も含め、各フェーズで必要となる具体的なアクションを解説します。\n\n# 更新情報\n* 2026/11/30 公開",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--wMs05wxA--/g_center%2Ch_280%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYm9va19jb3Zlci8yNzJmZmExODA0LmpwZWc=%2Cw_200/v1627283836/default/og-base-book_yz4z02.jpg?_a=BACMTiAE",
+    "fetched_at": "2026-11-30 20:59:22",
+    "ja_summary": "ITエンジニア採用広報を成功させるための実践ガイド。\n採用活動と組織づくりを連携させ、ミスマッチを防ぎながら魅力的な組織を築く方法を解説。\n生成AI活用や具体的なアクションも網羅。"
+  },
+  {
+    "title": "自分の予測アプリは、本番に出せる点検をどこまで済ませているのか？ ML Test Score の28項目で採点すると0.5点だった",
+    "link": "https://speakerdeck.com/takayuki0127/58-ml-test-score",
+    "source": "Speaker Deck (Tech)",
+    "published": "2026-11-30T06:30:30-05:00",
+    "summary": "機械学習を本番で使う前に確かめる28項目（Breck ら 2017「ML Test Score」）で、自分の YouTube 再生数の予測アプリを採点しました。最終の点は最も低い「見張り」の区分の0.5点で、28項目のうち0.5点が11、0点が17、自動で回っている点検は1つもありませんでした。\n\nnote：https://note.com/takayukimatsuura/n/nb613e0d6db54\nGitHub：https://github.com/takayuki-0127/japan-open-data-notes/tree/main/papers/P09_ml_test_score",
+    "image": "https://files.speakerdeck.com/presentations/221152b32e5a45f5b49faa21b7c4ccde/preview_slide_0.jpg?41581647",
+    "fetched_at": "2026-11-30 20:59:23",
+    "ja_summary": "・機械学習モデルの品質管理基準「ML Test Score（全28項目）」で自身の予測アプリを採点。\n・結果は28点満点中わずか0.5点（0.5点が11項目、0点が17項目）と低調。\n・全項目で自動化された点検は存在せず、本番運用に向けた信頼性確保の課題が浮き彫りになった。"
+  },
+  {
+    "title": "Why AI Output Is the New XSS",
+    "link": "https://speakerdeck.com/leichteckig/symfony-schwering-dangerous-reactivity",
+    "source": "Speaker Deck (Tech)",
+    "published": "2026-11-30T02:54:01-05:00",
+    "summary": "Developers know one golden rule: never use innerHTML on user input. Yet, as we're integrating Large Language Models (LLMs) into our applications, we often make a fatal mistake. We're treating AI output as a trusted source. This is fine. Well, not automatically...\n\nLet’s look at OWASP LLM05 and how \"Improper Output Handling\" affects web security. Therefore, let's discuss examples of how safe inputs can trick models, leading to vulnerabilities such as XSS and injection attacks. By the end, you’ll learn how to be \"professionally pessimistic\" for AI. You’ll see how to sanitize LLM data, safely render Markdown, and manage AI-generated content. Let's approach technology with caution, I look forward to exploring this with you! ❤️",
+    "image": "https://files.speakerdeck.com/presentations/77262a7d916b4b369b6d7d428608ca64/preview_slide_0.jpg?41577552",
+    "fetched_at": "2026-11-30 20:59:23",
+    "ja_summary": "・AIの出力を信頼し無防備に扱うことは、XSS等の脆弱性を招く重大なリスクである。\n・AI生成データはユーザー入力と同様に扱い、必ずサニタイズ（無害化）を行う必要がある。\n・AI活用時は「出力は常に悪意を含み得る」という前提で、厳格なセキュリティ対策を講じるべきである。"
+  },
+  {
+    "title": "ANDPAD Engineering Hiring Deck",
+    "link": "https://speakerdeck.com/andpad/andpad-engineering-hiring-deck",
+    "source": "Speaker Deck (Tech)",
+    "published": "2026-11-30T02:15:21-05:00",
+    "summary": "<p>\n  株式会社アンドパッドのエンジニア採用資料（Engineering Hiring Deck）です。<br />\n  「幸せを築く人を、幸せに。」をミッションに、建設業界のDX・バーティカルAIを推進するアンドパッドの開発組織・カルチャー・技術スタック・評価報酬制度などをまとめています。\n</p>\n\n<p><strong>最終更新日：</strong>2026年11月30日</p>\n\n<p><strong>目次</strong></p>\n<ul>\n  <li>01. 開発組織と文化（製販一体、AI活用、技術スタック）</li>\n  <li>02. ANDPADの事業（建設DX・AI戦略・グローバル展開）</li>\n  <li>03. 人事制度と報酬（キャリアラダー・給与レンジ公開）</li>\n  <li>04. 働く環境（働き方・福利厚生・開発者向け制度）</li>\n  <li>05. 採用情報（求める人物像・選考フロー）</li>\n  <li>Ap. 会社概要</li>\n</ul>\n\n<p><strong>採用情報・関連リンク</strong></p>\n<ul>\n  <li><a href=\"https://engineer.andpad.co.jp\">エンジニア採用サイト</a></li>\n  <li><a href=\"https://hrmos.co/pages/andpad/jobs/0000074/apply\">カジュアル面談のお申し込み</a></li>\n  <li><a href=\"https://tech.andpad.co.jp\">ANDPAD Tech Blog</a></li>\n  <li><a href=\"https://andpad.connpass.com\">イベント情報（connpass）</a></li>\n  <li><a href=\"https://x.com/andpad_dev\">開発公式 X（@andpad_dev）</a></li>\n  <li><a href=\"https://tech.andpad.co.jp/entry/2025/12/25/173000\">代表 稲田のブログ「ARR300億へ向けて」</a></li>\n</ul>",
+    "image": "https://files.speakerdeck.com/presentations/bfd093a858b84ecb9abe29bfa5fd672b/preview_slide_0.jpg?41577330",
+    "fetched_at": "2026-11-30 20:59:23",
+    "ja_summary": "建設DXを推進するアンドパッドが、開発組織やカルチャー、技術、人事制度などをまとめたエンジニア採用資料を公開。\n建設業界のDX・AI戦略やグローバル展開、キャリアパス、働く環境、求める人物像について詳述。\nエンジニア採用サイトやカジュアル面談申し込み、Tech Blogなど関連情報も紹介。"
+  },
+  {
+    "title": "Amazon が⾒ている攻撃と、 AI 時代の守り⽅",
+    "link": "https://speakerdeck.com/kmotohas/lt-amazon-ga-mi-te-iru-kougeki-to-ai-jidai-no-mamorikata",
+    "source": "Speaker Deck (Tech)",
+    "published": "2026-11-30T01:52:55-05:00",
+    "summary": "Cybersecurity Days in Japan（2026 年 12 月 1 日）で発表したライトニングトークの資料です。\n\nAWS が運用するおとりのセンサー網 MadPot の観測をもとに、攻撃者の AI エージェントが何を狙っているかを紹介します。題材は、脆弱性が公開される 4 日前に観測された悪用の試み（PHP2Shell）と、AI とクラウドの鍵を狙う攻撃（ARTEX）です。あわせて、Amazon 自身が AI で検出ルールを作っている仕組み（RuleForge）も取り上げます。\n\nそのうえで、AI 時代の守り方を「速さ × 広さ × 分担」の 3 つの観点で整理し、明日から取りかかれる 3 つのアクションを紹介しています。",
+    "image": "https://files.speakerdeck.com/presentations/8cbba0f243454746b288252011876149/preview_slide_0.jpg?41575686",
+    "fetched_at": "2026-11-30 20:59:23",
+    "ja_summary": "AI 攻撃は脆弱性公開前に始まり、クラウドの鍵を狙う。\nAmazon は AI で攻撃を検出し、防御ルールを自動生成。\nAI 時代の防御は「速さ・広さ・分担」で、明日からできる3つのアクションを提示。"
+  },
+  {
+    "title": "Japan Overture Maps Today",
+    "link": "https://speakerdeck.com/moritoru/overture-maps-current-state-foss4g-hokkaido-2026-en",
+    "source": "Speaker Deck (Tech)",
+    "published": "2026-11-30T00:53:42-05:00",
+    "summary": "I gave a talk at FOSS4G Hokkaido 2026 on what Overture Maps data looks like for Japan.\nFew people outside Japan have looked at it closely, so here is a quick summary.\nIn short: the quality varies a lot by theme. Judge it theme by theme, not as a whole.",
+    "image": "https://files.speakerdeck.com/presentations/432456aa8c4e4da0adbb3900edf05b6d/preview_slide_0.jpg?41575098",
+    "fetched_at": "2026-11-30 20:59:23",
+    "ja_summary": "日本のOverture Mapsデータはテーマごとに品質が大きく異なる。\n全体として評価せず、テーマごとに個別に判断が必要。\n北海道で開催されたFOSS4G 2026での講演内容をまとめたもの。"
+  },
+  {
+    "title": "初心者がダイエットアプリ作ってみた【個人開発】",
+    "link": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2",
+    "source": "Qiita (Popular)",
+    "published": "2026-11-28T20:54:45+09:00",
+    "summary": "## はじめに\n\nダイエットアプリを入れては消す、を何度も繰り返してきました。\n\n理由はいつも同じで、**体重計に乗るのがつらくなるから**です。\n昨日より 0.4kg 増えているだけで気持ちが折れて、記録が止まり、そのままアプリを開かなくなります。\n\nそこで、**体重を一切記録しないダイエットアプリ**を自分で作ってみました。\n\n- 記録するのは「摂取カロリー」だけ\n- アプリを開くと、画面いっ",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM5Njg4JTJGYjgzNjU5MDQ2ODgxMjEyZGZhYjdkZGQzNTY3ZmY5ZTAzMWY0ZTU5MyUyRnhfbGFyZ2UucG5nJTNGMTc5NTg0NTczMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9M2ZkYzhkMjE1ODA3ZTEyYjI0YjkxZjE0NDc0MjgyZmM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D2a116d764ba4cab8e3fa0a0113f54f12?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JTg4JTlEJUU1JUJGJTgzJUU4JTgwJTg1JUUzJTgxJThDJUUzJTgzJTgwJUUzJTgyJUE0JUUzJTgyJUE4JUUzJTgzJTgzJUUzJTgzJTg4JUUzJTgyJUEyJUUzJTgzJTk3JUUzJTgzJUFBJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJUUzJTgwJTkwJUU1JTgwJThCJUU0JUJBJUJBJUU5JTk2JThCJUU3JTk5JUJBJUUzJTgwJTkxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MmE2N2RkYTA1MmZhMjNlN2MyZThiMjk5NjYwMjkzNzM&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhZG1pbjIwMjYmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1kNGQ3NzUwNmZjZGFiMTI3ZTRjZDZlZWUwOTcxMmU3MA&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=b8b845670a4fe158cee4ac7caef5c9fd",
+    "fetched_at": "2026-11-30 20:59:24",
+    "ja_summary": "体重記録が辛くてダイエットアプリを挫折した個人開発者が、カロリー記録のみに特化した「体重を一切記録しない」新しいダイエットアプリを開発した。"
+  },
+  {
+    "title": "【朗報】Microsoft 365 CopilotがOneDriveのファイルを直接編集できるようになってた！CoworkなしでGitHub Copilotみたいに使える件",
+    "link": "https://qiita.com/yuyanz/items/c3bb4801c105d96fa79d",
+    "source": "Qiita (Popular)",
+    "published": "2026-11-26T19:59:23+09:00",
+    "summary": "\n## はじめに\n\nMicrosoft 365 Copilotくん、いつの間にかめちゃくちゃ進化していました。\n\n以前、Copilotのカスタム指示とOneDriveを組み合わせて、AIに自分専用の知識を蓄積させる仕組みを考えていました。\n\nただ、当時はファイルの保存先や既存ファイルの編集に制約があり、正直なところ少し使いづらい部分もありました。\n\nところが、今日（2026年11月19日）改めて試",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjQ4MzI3JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzc1MDQxMzg1P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iZjUzNjEyOTJmNWM1ODdlZjAwZWFmZDQ4OTcxNTIxMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D60649111dd89f0463437686305867948?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwJUU2JTlDJTk3JUU1JUEwJUIxJUUzJTgwJTkxTWljcm9zb2Z0JTIwMzY1JTIwQ29waWxvdCVFMyU4MSU4Q09uZURyaXZlJUUzJTgxJUFFJUUzJTgzJTk1JUUzJTgyJUExJUUzJTgyJUE0JUUzJTgzJUFCJUUzJTgyJTkyJUU3JTlCJUI0JUU2JThFJUE1JUU3JUI3JUE4JUU5JTlCJTg2JUUzJTgxJUE3JUUzJTgxJThEJUUzJTgyJThCJUUzJTgyJTg4JUUzJTgxJTg2JUUzJTgxJUFCJUUzJTgxJUFBJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJTlGJUVGJUJDJTgxQ293b3JrJUUzJTgxJUFBJUUzJTgxJTk3JUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NTc2MjFmOGJkMDUyNjVmZDBjZmVjMWU1YmE0YTFhNzk&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5dXlhbnomdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0wNzRiMzUzNzI5YmJjM2EzMjFkNWNlN2Y0NWQ2MzY0MA&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=4270e7336cdd3389064bee18a8c885a6",
+    "fetched_at": "2026-11-30 20:59:26",
+    "ja_summary": "Microsoft 365 CopilotがOneDriveファイルに直接アクセスし、編集可能になりました。\nこれにより、Cowork機能なしでGitHub CopilotのようにAIを活用できます。\n利便性が大幅に向上し、よりパーソナルなAIアシスタントとして利用可能になりました。"
+  },
+  {
     "title": "生命保険トップに聞く　日本生命 朝日智司社長｢相互会社ならではの『多面体』を目指す｣ | ビジネス | 東洋経済オンライン",
     "link": "https://toyokeizai.net/articles/-/966147?utm_source=rss&utm_medium=http&utm_campaign=link_back",
     "source": "東洋経済オンライン",
@@ -648,355 +998,5 @@
     "image": "https://files.speakerdeck.com/presentations/08fd7cce9e5b42b99a7478d5cf151fd5/preview_slide_0.jpg?41568257",
     "fetched_at": "2026-11-29 21:37:01",
     "ja_summary": "Ruby製分散KVS「ROMA」が、イベント開催を機に「イベント駆動開発」で復活。\n3週間で159件のPRをマージし、テスト先行やAI活用で開発を加速。\n眠らせているOSSがあれば、イベントLTでの復興を呼びかける。"
-  },
-  {
-    "title": "AI の表現力を Remote Composeで拡張したい",
-    "link": "https://speakerdeck.com/ryunen344/2026-11-29-wanna-extend-with-remote-compose",
-    "source": "Speaker Deck (Tech)",
-    "published": "2026-11-28T22:08:53-05:00",
-    "summary": "モバイルアプリ上で LLM とやりとりを行う UI は、既存の Server Driven UI (SDU) のアプローチを流用するパターンが多くみられます。 現在開発が進められている Jetpack Remote Compose では SDU とは異なるアプローチで UI を描画します。 Jetpack Remote Compose を応用し、より柔軟で表現力豊かな UI にチャレンジします。",
-    "image": "https://files.speakerdeck.com/presentations/492bb9f4691242c5a237caaec1dd3de2/preview_slide_0.jpg?41565464",
-    "fetched_at": "2026-11-29 21:37:01",
-    "ja_summary": "・モバイルアプリのAI対話画面で、従来のServer Driven UIに代わる「Jetpack Remote Compose」の活用を検討。\n・サーバー主導のUI構築とは異なる新しい描画手法を採用。\n・AIとの対話において、より柔軟で表現力の高いUIの実現を目指す。"
-  },
-  {
-    "title": "勉強しているのに成長しない？20代エンジニアが「経験」と「体験」を混同してはいけない理由【権力シリーズA】",
-    "link": "https://qiita.com/Nao52/items/3151b515e4bf81e97349",
-    "source": "Qiita (Popular)",
-    "published": "2026-11-26T20:04:54+09:00",
-    "summary": "> 本記事は「AIに奪われない力＝権力」シリーズのA（20代・若手プレイヤー向け）です。\n> 全体の考え方は [シリーズ総論](https://qiita.com/Nao52/items/743523a57a4d67cf34fe) をご覧ください。\n\n## ■ この記事はこんな人におすすめ\n\n- 本やスクールで勉強しているのに、仕事で成長している実感がない20代のエンジニア\n- 「今の仕事は雑務ば",
-    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjMyMTU5MiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTYzODUxODA1MD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NmI3NjA3NDhlY2NkNjdmMGQ5YjQ5MWE0NDk4ZDMzZTI%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZhZmM0ZGJhZjAzNThlOGQwYjM0NmM4ZDc1ZWIwMzdiMjVmNjc4MDY5JTJGb3JpZ2luYWwuanBnJTNGMTYwNzc1NjU4OD9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz03NjRmYjE2ODMxYjQ2ZDU0NTgwMmI1MGMzYWMxODM2MQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dc954960b299982a7e8003c488dcbf5b2?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JThCJTg5JUU1JUJDJUI3JUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgyJThCJUUzJTgxJUFFJUUzJTgxJUFCJUU2JTg4JTkwJUU5JTk1JUI3JUUzJTgxJTk3JUUzJTgxJUFBJUUzJTgxJTg0JUVGJUJDJTlGMjAlRTQlQkIlQTMlRTMlODIlQTglRTMlODMlQjMlRTMlODIlQjglRTMlODMlOEIlRTMlODIlQTIlRTMlODElOEMlRTMlODAlOEMlRTclQjUlOEMlRTklQTglOTMlRTMlODAlOEQlRTMlODElQTglRTMlODAlOEMlRTQlQkQlOTMlRTklQTglOTMlRTMlODAlOEQlRTMlODIlOTIlRTYlQjclQjclRTUlOTAlOEMlRTMlODElOTclRTMlODElQTYlRTMlODElQUYlRTMlODElODQlRTMlODElOTElRTMlODElQUElRTMlODElODQlRTclOTAlODYlRTclOTQlQjElRTMlODAlOTAlRTYlQTglQTklRTUlOEElOUIlRTMlODIlQjclRTMlODMlQUElRTMlODMlQkMlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz05OWVlNDBlZTNlZmI0NjFjMTQ2YzA0OThkZjQ1YjgwMQ&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBOYW81MiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc4NzU5Y2I3MTg3YTFlM2VhYWM5YjliYTkwMWUzZjFh&amp;blend-x=242&amp;blend-y=454&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;txt64=5qCq5byP5Lya56S-44K344Oz44K344Ki&amp;txt-x=242&amp;txt-y=539&amp;txt-width=838&amp;txt-clip=end%2Cellipsis&amp;txt-color=%231E2121&amp;txt-font=Hiragino%20Sans%20W6&amp;txt-size=28&amp;s=5462dea8edf879981b9f978f556c851a",
-    "fetched_at": "2026-11-29 21:37:02",
-    "ja_summary": "20代エンジニアが成長できないのは、「経験」と「体験」を混同しているから。\n単に業務をこなすだけでなく、主体的に学び、応用することで本当の力がつく。\nAI時代に生き残るには、この違いを理解し、意識的に「体験」を積むことが重要。"
-  },
-  {
-    "title": "手書きをやめた途端、ブログが全部AI臭くなったあなたへ！ マシにする方法教えます",
-    "link": "https://qiita.com/minorun365/items/faa50b7662b86e1df29c",
-    "source": "Qiita (Popular)",
-    "published": "2026-11-22T21:26:14+09:00",
-    "summary": "# 友達のブログが AI slop だらけになって、がっかりしていませんか？\n\nこの1年でブログをAIに書かせる人が増えましたよね。学んだことを面白く書いていた友達まで、情報量ばかりのビジーな記事を出すようになり、読まなくなった人も多いのではないでしょうか。\n\nとはいえ、アンチAIだった私ですら、最近はブログのほとんどを Claude Code に書いてもらっています。先日公開したこちらの記事もそ",
-    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxNjMzODU2JTJGYzIyNmJjMzRhYzZjNDVhMjFmNWU1MTJkMWM3MmE2ZjA5NzQ5NDU3OCUyRnhfbGFyZ2UucG5nJTNGMTY5OTk1NDk3Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTlhZDI4ODRkNmQ2MzEyNjMxZDJkNTBjOTZmOTA5ZjU%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkYxZTIwZGI1ZTdlNDA3ZWFlN2I5NzBlYzk5OTg4MGRjOGMzY2MwZjY0JTJGb3JpZ2luYWwuanBnJTNGMTY2NzI3NDk2Mz9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz04OTI0NDcwMDk1MDMyZjUxYmZlNzE3ZjVkOGUzYmE3ZA%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D75789497542ed55352086443c7ba4c98?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTg5JThCJUU2JTlCJUI4JUUzJTgxJThEJUUzJTgyJTkyJUUzJTgyJTg0JUUzJTgyJTgxJUUzJTgxJTlGJUU5JTgwJTk0JUU3JUFCJUFGJUUzJTgwJTgxJUUzJTgzJTk2JUUzJTgzJUFEJUUzJTgyJUIwJUUzJTgxJThDJUU1JTg1JUE4JUU5JTgzJUE4QUklRTglODclQUQlRTMlODElOEYlRTMlODElQUElRTMlODElQTMlRTMlODElOUYlRTMlODElODIlRTMlODElQUElRTMlODElOUYlRTMlODElQjglRUYlQkMlODElMjAlRTMlODMlOUUlRTMlODIlQjclRTMlODElQUIlRTMlODElOTklRTMlODIlOEIlRTYlOTYlQjklRTYlQjMlOTUlRTYlOTUlOTklRTMlODElODglRTMlODElQkUlRTMlODElOTkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0yNTFhMTFjMjVhNjE2OGUwZmY0N2I2NTYxYmUxOTljMw&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtaW5vcnVuMzY1JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9YThjYmQyMjBkNDc3NGM1MjI3MzBiOWExMjBkOWZlMGM&amp;blend-x=242&amp;blend-y=454&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;txt64=S0RESeOCouOCuOODo-OCpOODq-mWi-eZuuOCu-ODs-OCv-ODvOagquW8j-S8muekvg&amp;txt-x=242&amp;txt-y=539&amp;txt-width=838&amp;txt-clip=end%2Cellipsis&amp;txt-color=%231E2121&amp;txt-font=Hiragino%20Sans%20W6&amp;txt-size=28&amp;s=4a735cac932545d6b25aca1f115cea24",
-    "fetched_at": "2026-11-29 21:37:03",
-    "ja_summary": "AI生成特有の没個性な「AI臭い」記事が増加している。\nAIを導入しつつも、自分の視点や「人間味」を編集で加えることで、読み応えを維持できる。\nツールを使いこなす技術だけでなく、執筆者の個性を残す工夫が今後のブログ運営の鍵となる。"
-  },
-  {
-    "title": "Agent Harnessを理解するために、150行ほどのPythonで自作してみた",
-    "link": "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962",
-    "source": "Qiita (Popular)",
-    "published": "2026-11-19T17:28:17+09:00",
-    "summary": "## はじめに\n\nClaude Code、OpenAI Codex、OpenCode などの AI Coding Agent を使う機会が増えました。コードを読み、ファイルを編集し、テストを実行し、エラーを直す。複数のステップを自律的にこなしてくれます。\n\nただ、使っていると疑問が湧きます。\n\n**同じ LLM を使っているのに、なぜツールによって精度や使い勝手が違うのか？**\n\nその理由の一つが",
-    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MzA1MDA4JTJGNzE4YmZlNjc1MzFiODg4YTAzM2E0NDU4ODVhYWEzOTcwMjBkZTg3NSUyRnhfbGFyZ2UucG5nJTNGMTc3NDMzNTAyNz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTE5N2UxZjE2ODVjYWMzY2VlNjM4MGZlMThmMGFmY2Q%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZiNWFlY2JlOWIwYWVmMzU2ZGNlMTJiNjA3MWRlZWMxMjU4OGM5NjkzJTJGb3JpZ2luYWwuanBnJTNGMTcwOTcyMDcwNT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz1lNmM0YmM3MjlmODQ2NmNkMWViYzJmMzRkMTA5MWQ4Yw%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D3052d3c6b067f2f389ce2137801ab62f?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QWdlbnQlMjBIYXJuZXNzJUUzJTgyJTkyJUU3JTkwJTg2JUU4JUE3JUEzJUUzJTgxJTk5JUUzJTgyJThCJUUzJTgxJTlGJUUzJTgyJTgxJUUzJTgxJUFCJUUzJTgwJTgxMTUwJUU4JUExJThDJUUzJTgxJUJCJUUzJTgxJUE5JUUzJTgxJUFFUHl0aG9uJUUzJTgxJUE3JUU4JTg3JUFBJUU0JUJEJTlDJUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZTU5Mjk1NGJiZTQxMDU0ZWQ4ZWFiZThhNzQ1ZWZiYzk&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5YW1hbW90b19hX2dlbmVlJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MTExMWZkZDRkNTU0NDMwMWIzMDJkNjcwYWVjY2JiYjM&amp;blend-x=242&amp;blend-y=454&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;txt64=5qCq5byP5Lya56S-R2VORUU&amp;txt-x=242&amp;txt-y=539&amp;txt-width=838&amp;txt-clip=end%2Cellipsis&amp;txt-color=%231E2121&amp;txt-font=Hiragino%20Sans%20W6&amp;txt-size=28&amp;s=88633c988ff913b12d7b2b11368accd6",
-    "fetched_at": "2026-11-29 21:37:03",
-    "ja_summary": "AIコーディングエージェントの性能差が生じる要因を理解するため、仕組みを150行のPythonで自作・検証した。\nエージェントがコードの読み書きやテストを繰り返す「Agent Harness」の構造を学ぶ内容となっている。\n自作を通して、AIの精度や使い勝手を左右する基盤技術の理解を深める試みである。"
-  },
-  {
-    "title": "半導体設計のアームはライセンス収入5割増 AI需要は｢まったく減速していない｣ 自社チップ売上見通し最大20億ドルへ | 政治・経済・投資 | 東洋経済オンライン",
-    "link": "https://toyokeizai.net/articles/-/965066?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-    "source": "東洋経済オンライン",
-    "published": "Sun, 29 Nov 2026 11:30:00 +0900",
-    "summary": "英半導体設計大手のアームが11月4日、2026年7〜9月期の決算を発表。アームはCPUの設計図を半導体メーカーにライセンス供与し、契約時のライセンス料と、チップの出荷数に応じたロイヤルティを受け取る…",
-    "image": "https://tk.ismcdn.jp/mwimgs/c/8/1200w/img_c80ad4e3963dce38f9bad8a6bd6f353b109655.jpg?nextgen=false",
-    "fetched_at": "2026-11-29 12:42:19",
-    "ja_summary": "・英アームの直近決算はライセンス収入が5割増と好調で、AI需要は全く減速していない。\n・AI関連の設計需要が拡大しており、自社チップの売上見通しを最大20億ドルへ引き上げた。\n・半導体メーカーへの設計図供与と出荷数に応じたロイヤルティ収入で高い成長を維持している。"
-  },
-  {
-    "title": "【深刻バトル】オープンAIvs.アップル､機密情報の不正利用や雇用慣行を巡って訴訟合戦 | 政治・経済・投資 | 東洋経済オンライン",
-    "link": "https://toyokeizai.net/articles/-/966255?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-    "source": "東洋経済オンライン",
-    "published": "Sun, 29 Nov 2026 10:46:00 +0900",
-    "summary": "米アップルとオープンAIが互いに機密情報の不正利用や雇用慣行を巡り訴訟合戦を繰り広げています。",
-    "image": "https://tk.ismcdn.jp/mwimgs/e/2/1200w/img_e251a32f40e484a44ec15754d6e8b5f6372645.jpg?nextgen=false",
-    "fetched_at": "2026-11-29 12:42:19",
-    "ja_summary": "・アップルとオープンAIが機密情報の流出や引き抜きを巡り法廷で対立。\n・互いに相手を不正行為で提訴する泥沼の訴訟合戦へ発展。\n・AI覇権をめぐる両社の競争が激化し、法的リスクも深刻化している。"
-  },
-  {
-    "title": "一億総“標的”時代　Googleアカウントを「高度な保護」で死守する",
-    "link": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
-    "source": "Impress Watch",
-    "published": "",
-    "summary": "膨大な規模の個人情報の漏えいが相次いでおり、多くの国民がフィッシング詐欺などの攻撃に晒される危険性が出てきています。攻撃者はAIを駆使しているとされ、その手法や表現も進化していて、例えば「不審なメールには気をつける」といった“人間の注意力”に頼る行動は、早晩限界が来ると専門家から警鐘が鳴らされています。",
-    "image": "https://www.watch.impress.co.jp/img/ipw/list/2158/618/ga0001.jpg",
-    "fetched_at": "2026-11-29 12:42:36",
-    "ja_summary": "・AIを悪用した巧妙な詐欺が増加し、個人の注意力だけで防ぐのは限界。\n・フィッシング被害を防ぐため、Googleアカウントの「高度な保護機能」の導入が不可欠。\n・情報漏えいが多発する中、最新のセキュリティ対策でアカウントを死守する必要がある。"
-  },
-  {
-    "title": "楽天モバイルのauローミング、12月もエリア縮小　八王子や宇都宮など全国5地点で比較",
-    "link": "https://japan.cnet.com/article/35255549/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "KDDIが11月27日に更新した地図によると、楽天モバイルの利用者がauの4G回線を使える範囲は、12月以降に再び狭まる。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255549/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361533-file.jpg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361533-file.jpg",
-    "fetched_at": "2026-11-29 12:42:37",
-    "ja_summary": "・楽天モバイル向けau回線のローミング提供エリアが12月以降、全国5地点でさらに縮小する。\n・KDDIが公開した最新地図で判明し、八王子や宇都宮などが対象となる。\n・楽天自社回線の整備が進む地域で、au回線への接続範囲が順次終了していく見通し。"
-  },
-  {
-    "title": "筆者が海外旅行に持っていく唯一の充電器が「Ankerのユニバーサル充電器」である理由",
-    "link": "https://japan.cnet.com/article/35255531/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "数カ月前、ベルリンに出張した際、世界各地のコンセントで使える充電器のありがたみを身をもって知った。急に決まった出張だったので、荷物は必要最小限に抑えた。折りたたみ式のプラグを備えた、いつものモバイルバッテリーをかばんに放り込み、これで充電の準備は万全だと思っていた。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255531/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361483-file.jpg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361483-file.jpg",
-    "fetched_at": "2026-11-29 12:42:37",
-    "ja_summary": "・海外出張時に荷物を最小限に抑えるには、世界各国のコンセントに対応したAnkerのユニバーサル充電器が最適。\n・折りたたみ式プラグを備えた多機能な充電器一つあれば、場所を問わず確実にデバイスを充電できる。"
-  },
-  {
-    "title": "「もう研究に意味はないのか」…AIが未解決問題を次々突破、数学の若手研究者たちが抱く絶望とリーダー層への怒り",
-    "link": "https://www.businessinsider.jp/article/2611-math-ai-mathematicians-careers-crisis-jobs-future-mit/",
-    "source": "Business Insider Japan",
-    "published": "Sat, 28 Nov 2026 23:30:00 GMT",
-    "summary": "オープンAIが数学界の7大難問とされる「ミレニアム懸賞問題」の1つを解いたと発表してから2カ月超。MITが実施した調査によると、若手研究者の76%近くが、数学研究者としてのキャリアを追求する可能性が低下したと回答しました。",
-    "image": "https://media.loom-app.com/loom/2026/11/02/b87332e0-0395-4595-a723-40fe1b118000/original.jpg?w=1200",
-    "fetched_at": "2026-11-29 12:42:37",
-    "ja_summary": "・AIが数学の難問を次々と解決し、若手研究者の約76%がキャリアへの意欲を喪失。\n・研究の意義が揺らぐ中、現場の若手と組織のリーダー層との間で深刻な対立が生じている。"
-  },
-  {
-    "title": "シリコンバレーに「新たな波」が到来…コンサルティング系AIスタートアップ5社",
-    "link": "https://www.businessinsider.jp/article/5-ai-powered-consulting-startups-aily-promptql-profound-dialogue-c/",
-    "source": "Business Insider Japan",
-    "published": "Fri, 27 Nov 2026 08:05:00 GMT",
-    "summary": "シリコンバレーでは、「コンサルティングテック」と呼ばれる新たなAI分野に投資家が巨額の資金を注ぎ込んでいます。",
-    "image": "https://media.loom-app.com/loom/2026/04/05/c6068f28-517b-41c6-a9e4-bf9e312caecb/original.jpg?w=1200",
-    "fetched_at": "2026-11-29 12:42:37",
-    "ja_summary": "・シリコンバレーでAIを活用した「コンサルティングテック」が急成長中。\n・専門的な知見をAIで自動化・効率化する分野に投資資金が集中している。\n・AIによるコンサルティング業務の変革が新たなビジネスの潮流となっている。"
-  },
-  {
-    "title": "コストコで発電機が売り切れ、非常食にも注文殺到…相次ぐシステム障害とAIへの不安から",
-    "link": "https://www.businessinsider.jp/article/2611-prepping-shoppers-retailers-increased-demand-after-outages/",
-    "source": "Business Insider Japan",
-    "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-    "summary": "サイバー攻撃や停電、戦争への不安から非常時に備える人が増え、コストコやトラクター・サプライなどの小売業者では、発電機や非常食セットの売り上げが伸びています。",
-    "image": "https://media.loom-app.com/loom/2026/11/23/36cd12a8-2a5e-4133-80df-2077c99ca8c3/original.jpg?w=1200",
-    "fetched_at": "2026-11-29 12:42:37",
-    "ja_summary": "・サイバー攻撃や戦争への不安から、非常用発電機や食料の需要が急増。\n・コストコなどで品切れが相次ぐなど、備蓄への関心が高まっている。\n・システム障害やAIへの懸念が、消費者の危機管理意識を後押ししている。"
-  },
-  {
-    "title": "【書評】 Python機械学習スタートブック",
-    "link": "https://note.com/npaka/n/nf2b33e18c584",
-    "source": "note (npaka)",
-    "published": "Sun, 29 Nov 2026 09:54:15 +0900",
-    "summary": "<p id=\"1121dd14-9ecd-41ea-b4de-fa8555a11c9f\" name=\"1121dd14-9ecd-41ea-b4de-fa8555a11c9f\">ChatGPTをきっかけに、AIの世界に入った人は多いと思います。文章を書いたり、コードを作ったりするのにAIを使っていても、「<strong>機械学習</strong>」という言葉にはあまりなじみがない人もいるのではないでしょうか。</p><p id=\"ee038b77-e0d3-4c49-9aeb-4e89571c88fb\" name=\"ee038b77-e0d3-4c49-9aeb-4e89571c88fb\">加納徹さんの『<strong>Python機械学習スタートブック</strong>』は、そんな人におすすめしたい一冊です。Pythonで実際にコードを動かしながら、機械学習の基本から生成AIまでを一通り学べます。</p><br /><a href=\"https://note.com/npaka/n/nf2b33e18c584\">続きをみる</a>",
-    "image": "https://assets.st-note.com/production/uploads/images/342151949/rectangle_large_type_2_6bcd0ba94f426644e0382befb3548d37.png?width=800",
-    "fetched_at": "2026-11-29 12:42:38",
-    "ja_summary": "・AIに興味がある初心者向けに、機械学習の基礎から生成AIまでをPythonで実践的に学べる入門書。\n・実際にコードを動かすことで、AIの仕組みを体験しながら体系的に理解できる。\n・ChatGPTなどの活用から一歩進んで、AIの技術的背景を学びたい人に最適な一冊。"
-  },
-  {
-    "title": "RDK S100 ・ RDK S100P の概要 - AI推論と関節制御を1枚にまとめるロボット開発ボード",
-    "link": "https://note.com/npaka/n/nf87a7359b7ef",
-    "source": "note (npaka)",
-    "published": "Tue, 24 Nov 2026 20:19:33 +0900",
-    "summary": "<p id=\"210d95c0-bb8a-423c-bab4-4b8aba7ef7bb\" name=\"210d95c0-bb8a-423c-bab4-4b8aba7ef7bb\">「RDK S100」「RDK S100P」の概要をまとめました。</p><br /><br /><a href=\"https://note.com/npaka/n/nf87a7359b7ef\">続きをみる</a>",
-    "image": "https://assets.st-note.com/production/uploads/images/340202255/rectangle_large_type_2_36a399b5d2624c63f76f055c4c19310e.png?width=800",
-    "fetched_at": "2026-11-29 12:42:38",
-    "ja_summary": "・「RDK S100/S100P」は、AI推論機能とロボットの関節制御機能を1枚のボードに集約した開発用基板。\n・高性能な演算と精密なモーター制御を同時に実現し、ロボット開発の効率化と小型化に貢献。\n・AIロボット開発におけるハードウェア構築の手間を大幅に削減できる。"
-  },
-  {
-    "title": "AIの果実を国民へ 米台韓で動き",
-    "link": "https://news.yahoo.co.jp/pickup/6604165?source=rss",
-    "source": "Yahoo!ニュース IT・科学",
-    "published": "Fri, 27 Nov 2026 04:24:22 GMT",
-    "summary": "",
-    "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/minamiryuta/02775068/title-1795684847895.jpeg?exp=10800",
-    "fetched_at": "2026-11-29 12:42:40",
-    "ja_summary": "・米国、台湾、韓国がAI技術を経済成長と国民生活の向上へ直結させる戦略を加速。\n・半導体供給網の強化とAIインフラ投資により、産業競争力の維持・拡大を図る。\n・各国の国家戦略を通じ、AIによる経済の底上げと社会的恩恵の還元を目指す。"
-  },
-  {
-    "title": "IBMコンサルとマイクロソフト、AIエージェント基盤を発表--FDEが導入を支援",
-    "link": "https://japan.zdnet.com/article/35255506/",
-    "source": "ZDNET Japan",
-    "published": "",
-    "summary": "米IBM Consultingと米Microsoftは、人が業界固有の業務プロセスを遂行することを支援するAIエージェントの構築、運用、ガバナンスを可能にするエージェント型プラットフォーム「Imagine Enterprise」を発表した。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35255506/\"><img src=\"https://japan.zdnet.com/storage/2026/11/27/9c1191fb402ed3b36f370ad1b0cd0839/t/184/138/d/20261127_adobestock_497109796_1280x960.jpg\" /></a>",
-    "image": "https://japan.zdnet.com/storage/2026/11/27/9c1191fb402ed3b36f370ad1b0cd0839/t/184/138/d/20261127_adobestock_497109796_1280x960.jpg",
-    "fetched_at": "2026-11-29 12:42:41",
-    "ja_summary": "・IBMとマイクロソフトが業務特化型AIエージェント基盤「Imagine Enterprise」を発表。\n・AIの構築から運用、ガバナンスまでを一元管理し、企業活動の効率化を支援する。\n・FDEが導入をサポートし、専門業務でのAI活用を迅速に実現する。"
-  },
-  {
-    "title": "シャドーAIやMCPをどう把握する？--タニウムのCTOが語る安全なAI統制",
-    "link": "https://japan.zdnet.com/article/35255460/",
-    "source": "ZDNET Japan",
-    "published": "",
-    "summary": "米国ラスベガスで開催した年次イベント「Converge2026」では、自律型エンドポイント管理のAI基盤「Tanium Atlas」の機能拡張と、組織内のAI利用を可視化する新ソリューション「Tanium AgentSight」が発表された。企業が抱える運用現場の不安をどう解消し、どこから導入を始めるべきか。TaniumのCTOであるHarman Kaur氏に話を聞いた。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35255460/\"><img src=\"https://japan.zdnet.com/storage/2026/11/26/0417991a4b312e76df0f0afe73b38f8a/t/184/138/d/261126_tanium_001.JPG\" /></a>",
-    "image": "https://japan.zdnet.com/storage/2026/11/26/0417991a4b312e76df0f0afe73b38f8a/t/184/138/d/261126_tanium_001.JPG",
-    "fetched_at": "2026-11-29 12:42:41",
-    "ja_summary": "・TaniumがAI基盤「Tanium Atlas」を拡張し、組織内のAI利用を可視化する「Tanium AgentSight」を発表した。\n・シャドーAIやMCPといった企業が抱えるAI利用のセキュリティリスクを把握・統制するための新機能。\n・CTOが語る、企業が安全かつ適切にAIを管理・運用するための導入アプローチを解説。"
-  },
-  {
-    "title": "AIエージェント導入で検出時間は短縮、暴走懸念やコスト急増が課題に--Splunk調査",
-    "link": "https://japan.zdnet.com/article/35255498/",
-    "source": "ZDNET Japan",
-    "published": "",
-    "summary": "シスコシステムズは、グローバルレポート「Splunkオブザーバビリティの現状 2026」を発表した。Cisco SystemsによるSplunk買収以前から毎年実施されていた調査で、今回は6回目となる。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35255498/\"><img src=\"https://japan.zdnet.com/storage/2026/11/27/0f17a3906e1886b8e3ac07491c38babe/t/184/138/d/261125_spkunk_001.jpg\" /></a>",
-    "image": "https://japan.zdnet.com/storage/2026/11/27/0f17a3906e1886b8e3ac07491c38babe/t/184/138/d/261125_spkunk_001.jpg",
-    "fetched_at": "2026-11-29 12:42:41",
-    "ja_summary": "・AIエージェントの導入により、システム障害などの検出時間が短縮された。\n・一方で、AIの暴走リスクや運用コストの急増が新たな懸念点として浮上している。\n・シスコシステムズの最新調査により、活用メリットと課題の両面が明らかになった。"
-  },
-  {
-    "title": "IIJ社長が説く「AIの活用・管理基盤およびガバナンスへの対応」",
-    "link": "https://japan.zdnet.com/article/35255468/",
-    "source": "ZDNET Japan",
-    "published": "",
-    "summary": "今回は、IIJ 代表取締役 社長執行役員 Co-CEO ＆ COO 谷脇康彦氏と、PwC Japan ディレクター ピヴェット久美子氏の「明言」を紹介する。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35255468/\"><img src=\"https://japan.zdnet.com/storage/2026/11/26/09db5ef46357fb82632f7a18d4bab964/t/184/138/d/20261127_matsuoka_1280x960.jpg\" /></a>",
-    "image": "https://japan.zdnet.com/storage/2026/11/26/09db5ef46357fb82632f7a18d4bab964/t/184/138/d/20261127_matsuoka_1280x960.jpg",
-    "fetched_at": "2026-11-29 12:42:41",
-    "ja_summary": "IIJの谷脇社長とPwCのピヴェット氏が、企業におけるAI活用と管理基盤の構築、およびガバナンス体制の重要性を説いた。\nAIを安全かつ有効にビジネスへ導入するための指針と管理手法を専門家の視点から提示している。"
-  },
-  {
-    "title": "Anthropicの能動型エージェント「Claude Duet」が国内でも試験提供、アプリを閉じても作業を継続",
-    "link": "https://www.techno-edge.net/article/2026/11/27/5841.html",
-    "source": "TechnoEdge",
-    "published": "Fri, 27 Nov 2026 16:40:34 +0900",
-    "summary": "Anthropicは、メールや予定を毎朝確認して要対応の事項を知らせるエージェントアプリ「Claude Duet」の試験提供の対象に日本を追加しました。Pro・Max・Ultraプランの利用者が招待制で利用でき、追加料金は不要です。",
-    "image": "https://www.techno-edge.net/imgs/rss/36042.png",
-    "fetched_at": "2026-11-29 12:42:43",
-    "ja_summary": "・AnthropicのAIエージェント「Claude Duet」が日本でも試験提供を開始\n・アプリを閉じてもメールや予定の管理・実行を自動で継続可能\n・Pro以上のプラン利用者は招待制で追加料金なしで利用可能"
-  },
-  {
-    "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
-    "link": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-    "source": "Zenn Trends",
-    "published": "Sat, 28 Nov 2026 12:38:14 GMT",
-    "summary": "AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適切に決められるようにするには、何をすればよいか。確認の多さは、その判断がずれている事の表れだと考えた。 芯は 2 つだ。AI の確認には必ず「私ならこうする」という推奨を付けさせる。そして答えが...",
-    "image": "https://res.cloudinary.com/zenn/image/upload/s--1OZKP3wz--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E5%2588%25A4%25E6%2596%25AD%25E3%2582%2592%25E8%2582%25B2%25E3%2581%25A6%25E3%2582%258B%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25EF%25BC%259A%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%25AB%25E6%258E%25A8%25E5%25A5%25A8%25E3%2582%2592%25E4%25BB%2598%25E3%2581%2591%25E3%2581%2595%25E3%2581%259B%25E3%2580%2581%25E5%25BE%258C%25E3%2581%25A7%25E7%25AD%2594%25E3%2581%2588%25E5%2590%2588%25E3%2582%258F%25E3%2581%259B%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Sei%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VlYjdkMGRlNzguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%25E3%2582%25A2%25E3%2582%25AF%25E3%2583%2586%25E3%2582%25A3%25E3%2583%2596%25E3%2582%25B3%25E3%2582%25A2%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM0YzlkMWNiMjUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "fetched_at": "2026-11-29 12:42:46",
-    "ja_summary": "・AIからの過剰な確認作業がボトルネックになっている。\n・AIに独自の「推奨案」を提示させ、事後に答え合わせをする仕組みを導入する。\n・このプロセスを繰り返すことで、AIの自律的な判断力と推奨の精度を向上させる。"
-  },
-  {
-    "title": "Innovation Sandbox on AWS v1.4 がリリースされました！",
-    "link": "https://zenn.dev/aws_japan/articles/innovation-sandbox-on-aws-v140-changes",
-    "source": "Zenn Trends",
-    "published": "Fri, 27 Nov 2026 06:44:56 GMT",
-    "summary": "こんにちは。AWS ソリューションアーキテクトの北川です。 Innovation Sandbox on AWS（以下 ISB）は、期限付きの AWS サンドボックス環境をセルフサービスで払い出し、使い終わったら自動でクリーンアップして再利用する仕組みを構築できる AWS ソリューションです。前回の v1.3 については Innovation Sandbox on AWS v1.3 がリリースされました！ で紹介しました。 2026 年 11 月 24 日にリリースされた v1.4 は、公式の告知で「A governed place to build with AI」と銘打たれています。サ...",
-    "image": "https://res.cloudinary.com/zenn/image/upload/s--7osW660O--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Innovation%2520Sandbox%2520on%2520AWS%2520v1.4%2520%25E3%2581%258C%25E3%2583%25AA%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25B9%25E3%2581%2595%25E3%2582%258C%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%25EF%25BC%2581%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Yuki%2520Kitagawa%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmZTY2NGI3N2IuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A2%25E3%2583%259E%25E3%2582%25BE%25E3%2583%25B3%2520%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2593%25E3%2582%25B9%2520%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%2591%25E3%2583%25B3%2520%2528%25E6%259C%2589%25E5%25BF%2597%2529%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Q0YzkwZGZlMzcuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
-    "fetched_at": "2026-11-29 12:42:48",
-    "ja_summary": "AWS環境をセルフサービスで払い出し自動削除できる「Innovation Sandbox on AWS」のv1.4がリリースされました。\n今回のアップデートは「AI開発のためのガバナンス環境」がテーマとなっており、AI構築に適した環境提供が強化されています。\n利用期間を限定したサンドボックス環境を容易に構築・運用できる点はそのままに、よりセキュアなAI活用を支援します。"
-  },
-  {
-    "title": "カナダとドイツの「AI同盟」に注目、原動力は中堅国の危機感",
-    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/112600048/",
-    "source": "日経クロステック 総合",
-    "published": "",
-    "summary": "米国と中国というAI（人工知能）大国の技術に依存しない、主権AI（ソブリンAI）を開発する機運が世界中で高まっている。その中でも注目すべきは、カナダとドイツによる「主権技術同盟（Sovereign Technology Alliance）」だ。2国が連携してスタートアップを後押しし、独自の基盤モデル開発を進めている。",
-    "image": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/112600048/topm.jpg?20220512",
-    "fetched_at": "2026-11-29 08:09:10",
-    "ja_summary": "・米中に依存しない「主権AI」の確立に向け、カナダとドイツが技術同盟を締結。\n・両国が連携してスタートアップを支援し、独自のAI基盤モデル開発を推進。\n・AI大国の支配力を回避するため、中堅国が自国の技術主権を強化する動きが加速。"
-  },
-  {
-    "title": "ZOZOTOWN、最大約594万人分の注文情報など漏えいのおそれ　退会者も対象",
-    "link": "https://japan.cnet.com/article/35255547/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "ZOZOは11月27日、ファッション通販サイト「ZOZOTOWN」が不正アクセスを受け、最大約594万人分の注文内容やポイント利用履歴などが漏えいしたおそれがあると発表した。対象には一部の退会者も含まれる。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255547/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361520-file.jpg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361520-file.jpg",
-    "fetched_at": "2026-11-29 08:09:14",
-    "ja_summary": "・ZOZOTOWNが不正アクセスを受け、最大約594万人分の個人情報が流出した可能性を発表。\n・漏えい対象には、過去の退会者も含まれている。\n・注文内容やポイント利用履歴などの情報が流出したおそれがある。"
-  },
-  {
-    "title": "「マイナアプリ」に脆弱性3件　iPhone・Androidとも最新版への更新を",
-    "link": "https://japan.cnet.com/article/35255548/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "JPCERT/CCと情報処理推進機構（IPA）は11月27日、デジタル庁のスマートフォン向け「マイナアプリ」（旧マイナポータルアプリ）に3件の脆弱性があると公表した。iPhone版、Android版ともに、アプリを最新版に更新するよう呼びかけている。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255548/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361522-file.jpg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361522-file.jpg",
-    "fetched_at": "2026-11-29 08:09:14",
-    "ja_summary": "・マイナアプリに3件の脆弱性が判明。\n・iPhone・Androidともに悪用のリスクあり。\n・直ちに最新版へアップデートすること。"
-  },
-  {
-    "title": "「犬型ロボット」が照明の明るさを自動測定　パナソニックEW、現場の効率化に向け開発",
-    "link": "https://japan.cnet.com/article/35255428/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "球場の照明検査で、測定地点にコーンを置いて回る手間を犬型ロボットで省く。パナソニック エレクトリックワークスは11月25日、大阪府門真市で、指定された地点を自分で回り、その場所の明るさを測って記録するロボットを実演した。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35255428/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361176-file.jpg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1361176-file.jpg",
-    "fetched_at": "2026-11-29 08:09:14",
-    "ja_summary": "パナソニックが球場の照明点検を自動化する犬型ロボットを開発。\nロボットが指定地点を巡回して明るさを測定・記録することで、人手による設置作業の手間を省く。\n現場作業の効率化を目指し、実演を通じて技術を公開した。"
-  },
-  {
-    "title": "アリババのカード型AIレコーダー QwenNote A1発売　日本語音声100万時間超で最適化、データは国内で処理。他社AIとMCP連携も対応",
-    "link": "https://www.techno-edge.net/article/2026/11/27/5836.html",
-    "source": "TechnoEdge",
-    "published": "Fri, 27 Nov 2026 12:51:26 +0900",
-    "summary": "アリババがカード型のAIボイスレコーダー「QwenNote A1」を日本で発売しました。",
-    "image": "https://www.techno-edge.net/imgs/rss/36023.jpg",
-    "fetched_at": "2026-11-29 08:09:20",
-    "ja_summary": "・アリババがカード型AIレコーダー「QwenNote A1」を日本で発売\n・日本語音声100万時間超の学習で高精度な文字起こしを実現し、データは国内で安全に処理\n・他社AIと連携可能なMCPに対応し、ビジネス効率化を支援"
-  },
-  {
-    "title": "3000を超える『GTA6』PC移植プロジェクト、Githubから削除。AIツールが非公式開発の大量発生を助長？",
-    "link": "https://www.techno-edge.net/article/2026/11/27/5835.html",
-    "source": "TechnoEdge",
-    "published": "Fri, 27 Nov 2026 12:00:07 +0900",
-    "summary": "人気ゲーム『GTA6』開発元のRockstar Gamesを傘下に持つTake-Two Interactiveは、同作の非公式PC移植プロジェクトへの対策に乗り出しています。",
-    "image": "https://www.techno-edge.net/imgs/rss/36021.jpg",
-    "fetched_at": "2026-11-29 08:09:20",
-    "ja_summary": "・Rockstar Gamesの親会社が『GTA6』の非公式PC移植プロジェクトを一斉削除。\n・AIツールの普及により、無断の移植開発が急増したことが背景。\n・著作権保護のため、企業側が非公式プロジェクトへの対策を強化している。"
-  },
-  {
-    "title": "ブラックフライデーとAI：Adobeを解約しようとしたら、年額8万円が3万5000円になった話",
-    "link": "https://www.techno-edge.net/article/2026/11/27/5834.html",
-    "source": "TechnoEdge",
-    "published": "Fri, 27 Nov 2026 12:00:03 +0900",
-    "summary": "ブラックフライデーでIllustrator解約を試みたが、プラン変更で返金を含む総支出を抑え、月額3278円で1年間様子を見る作戦に成功",
-    "image": "https://www.techno-edge.net/imgs/rss/36014.png",
-    "fetched_at": "2026-11-29 08:09:20",
-    "ja_summary": "・Adobeの解約手続きを進めると、引き止め策として大幅な割引オファーが提示される。\n・交渉により、Illustratorを年間3万5000円（月額約2900円相当）で利用可能に。\n・解約画面を最後まで進めることが、サブスク費用を抑える有効な手段となる。"
-  },
-  {
-    "title": "デジタル庁職員による生成AIの利用実績に関する資料を掲載しました",
-    "link": "https://www.digital.go.jp/news/08ded405-ca03-48c7-9b92-6b8878854a74",
-    "source": "デジタル庁",
-    "published": "Fri, 27 Nov 2026 15:00:00 +0900",
-    "summary": "",
-    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-    "fetched_at": "2026-11-29 08:09:20",
-    "ja_summary": "デジタル庁は、職員による生成AIの利用状況に関するデータを公開しました。\n業務での活用実績や具体的な事例を明らかにすることで、透明性を高めています。\n詳細は公式サイトにて確認可能です。"
-  },
-  {
-    "title": "ガバメントAI 源内の公式ロゴをリリースしました",
-    "link": "https://www.digital.go.jp/news/bfe6c5a3-8f12-4555-a98d-8a3502a307df",
-    "source": "デジタル庁",
-    "published": "Fri, 27 Nov 2026 15:00:00 +0900",
-    "summary": "",
-    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-    "fetched_at": "2026-11-29 08:09:20",
-    "ja_summary": "・行政DXを推進するプラットフォーム「ガバメントAI 源内」の公式ロゴが完成。\n・ロゴは行政サービスの未来と、人とAIの調和を象徴するデザイン。\n・今後はブランディングを強化し、公共分野でのAI活用を加速させる。"
-  },
-  {
-    "title": "ガバメントAI 源内をOSS（オープンソースソフトウェア）として公開しました",
-    "link": "https://www.digital.go.jp/news/907c8e5d-2f4f-4bd7-9400-37c9f4221d7d",
-    "source": "デジタル庁",
-    "published": "Fri, 27 Nov 2026 15:00:00 +0900",
-    "summary": "",
-    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-    "fetched_at": "2026-11-29 08:09:20",
-    "ja_summary": "・行政専用AI「ガバメントAI 源内」のソースコードがOSSとして公開された。\n・誰でも自由に利用・改変が可能となり、自治体間のAI活用や開発の加速が期待される。\n・透明性の高い開発体制へ移行し、行政業務の効率化とデジタル化を推進する。"
-  },
-  {
-    "title": "【終了】ガバメントAIで試用する国内大規模言語モデル（LLM）の公募について",
-    "link": "https://www.digital.go.jp/news/1b093bba-a4c8-4001-8a92-ff3667a69198",
-    "source": "デジタル庁",
-    "published": "Fri, 27 Nov 2026 15:00:00 +0900",
-    "summary": "",
-    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-    "fetched_at": "2026-11-29 08:09:20",
-    "ja_summary": "デジタル庁によるガバメントAI導入に向けた国内LLMの公募は終了しました。\n今後は選定されたモデルを用いて、行政業務での試用・検証が進められます。\n公募に関する新規の受付は停止しているためご注意ください。"
-  },
-  {
-    "title": "ガバメントAIで試用する国内大規模言語モデル（LLM）の公募結果",
-    "link": "https://www.digital.go.jp/news/10d55c63-b3e1-42b9-9cc5-93a06943ae0e",
-    "source": "デジタル庁",
-    "published": "Fri, 27 Nov 2026 15:00:00 +0900",
-    "summary": "",
-    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
-    "fetched_at": "2026-11-29 08:09:20",
-    "ja_summary": "申し訳ございませんが、要約するための「概要」のテキストが入力されておりません。概要部分を追記いただければ、すぐに要約を作成いたします。"
-  },
-  {
-    "title": "Anthropic prices initial public offering",
-    "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-    "source": "Anthropic (News)",
-    "published": "Wed, 18 Nov 2026 00:00:00 +0000",
-    "summary": "Anthropic prices initial public offering",
-    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-    "fetched_at": "2026-11-29 08:09:22",
-    "ja_summary": "・AI開発企業のAnthropicが新規株式公開（IPO）の価格を決定した。\n・上場に向けた具体的なプロセスが進行している。"
   }
 ]
