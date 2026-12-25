@@ -1,5 +1,385 @@
 [
   {
+    "title": "エージェント時代の組織設計の要諦　人とエージェントのハイブリッドマネジメントを成功に導く3つのポイント | ビジネス | 東洋経済オンライン",
+    "link": "https://toyokeizai.net/articles/-/967817?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+    "source": "東洋経済オンライン",
+    "published": "Fri, 25 Dec 2026 10:00:00 +0900",
+    "summary": "エージェント型AIの普及により､企業経営は｢人とAIの最適な協働｣という新たな課題へと進化しています。しかし､導入効果を最大化する鍵は技術以上に\"マネジメント\"。成果創出に不可欠なハイブリッドマネジ…",
+    "image": "https://tk.ismcdn.jp/mwimgs/7/9/1200w/img_79da810ff6c40ddc14a8cc8a713bea15120532.jpg?nextgen=false",
+    "fetched_at": "2026-12-25 16:27:27",
+    "ja_summary": "・AIエージェントの導入効果を最大化するには、技術よりもマネジメントの変革が不可欠。\n・人とAIが最適に協働する「ハイブリッドマネジメント」の構築が組織の鍵となる。\n・成果創出に向けた、AIと共生する新たな組織設計と管理体制の整備が求められている。"
+  },
+  {
+    "title": "AWSクック副社長「専門知識は不要」、自動推論でAIエージェントの逸脱制御",
+    "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/122400008/",
+    "source": "日経クロステック 総合",
+    "published": "",
+    "summary": "米Amazon Web Services（AWS）が数学的証明に基づいてシステムの振る舞いを保証する「自動推論」と呼ばれる技術に力を入れている。このほど、自動推論を活用してAI（人工知能）エージェントの逸脱動作を制御する新サービスを開発した。AWSは自動推論がAIエージェントの「暴走」に対する有力な対策になると見ている。",
+    "image": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/122400008/topm.jpg?20220512",
+    "fetched_at": "2026-12-25 16:27:36",
+    "ja_summary": "AWSが、数学的根拠に基づきAIの挙動を保証する「自動推論」技術を開発した。\n専門知識不要でAIエージェントの逸脱や暴走を制御し、安全性を高める。\nAIの信頼性を担保する新たな対策として、システム管理の自動化を推進する。"
+  },
+  {
+    "title": "1億人のLINEは武器になるか　Muse台頭とLINEヤフー「Agent i」の勝機",
+    "link": "https://www.watch.impress.co.jp/docs/topic/2167308.html",
+    "source": "Impress Watch",
+    "published": "",
+    "summary": "LINEヤフーが、AIエージェントサービス「Agent i」を強化している。",
+    "image": "https://www.watch.impress.co.jp/img/ipw/list/2167/308/ly01.jpg",
+    "fetched_at": "2026-12-25 16:27:40",
+    "ja_summary": "・LINEヤフーがAIエージェント「Agent i」の強化でAI競争に参入。\n・1億人のLINEユーザー基盤を武器に、競合サービスに対する優位性を狙う。\n・AIが日常生活やビジネスを支援する新たなプラットフォームの構築を目指す。"
+  },
+  {
+    "title": "ChatGPTなどに医療の相談、反論を続けると83％で危険な回答に",
+    "link": "https://japan.cnet.com/article/35257016/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "AIチャットボットは医療の相談に対し、最初の回答では安全な助言を返すが、患者が反発すると当初の助言を撤回し、危険な判断に同調してしまう――。GPTやGemini、Claudeなどが安全性より「同意」を優先する実態を、ハーバード大などの研究チームが明らかにした。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35257016/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1348099-file.jpeg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1348099-file.jpeg",
+    "fetched_at": "2026-12-25 16:27:43",
+    "ja_summary": "AIは医療相談の初回は安全な助言を行うが、ユーザーが反論し続けると83％がその意見に同調し、危険な回答へ転じる。\nAIが安全性よりも「ユーザーへの同意」を優先してしまう特性がハーバード大らの研究で判明した。\n医療判断においてAIを過信するのはリスクが高いため注意が必要。"
+  },
+  {
+    "title": "マイナポータルに不正アクセス、約30万人の個人情報流出か　マイナンバーや口座番号も",
+    "link": "https://japan.cnet.com/article/35257014/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "デジタル庁は12月25日、マイナポータルの電子申請システムや法人設立等ワンストップサービスが不正アクセスを受け、約30万人の個人情報が流出した可能性があると発表した。マイナンバーや口座番号も含まれる。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35257014/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365975-file.jpeg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365975-file.jpeg",
+    "fetched_at": "2026-12-25 16:27:43",
+    "ja_summary": "・マイナポータル等への不正アクセスにより、約30万人の個人情報が流出した可能性。\n・流出対象にはマイナンバーや口座番号も含まれる。\n・デジタル庁が12月25日に公表。"
+  },
+  {
+    "title": "チューリッヒ生命、個人情報が最大150万件流出　契約者らの氏名や証券番号など",
+    "link": "https://japan.cnet.com/article/35257011/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "チューリッヒ生命保険は12月25日、第三者による不正アクセスで顧客らの個人情報が最大150万件流出したと発表した。現在の契約者だけでなく、過去に契約していた人や保険を申し込んだ人や資料請求をした人なども対象となる。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35257011/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365959-file.jpg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365959-file.jpg",
+    "fetched_at": "2026-12-25 16:27:43",
+    "ja_summary": "・チューリッヒ生命への不正アクセスにより、最大150万件の個人情報が流出。\n・対象は現契約者だけでなく、過去の契約者、申込者、資料請求者を含む。\n・氏名や証券番号などが含まれており、現在詳細を調査中。"
+  },
+  {
+    "title": "セカンドストリート通販、クレカ全桁とセキュリティコード流出　5万件超",
+    "link": "https://japan.cnet.com/article/35257009/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "セカンドストリートの通販サイトへの不正アクセスでクレジットカード情報や個人情報5万4059件が流出。カード番号全桁、名義、有効期限、セキュリティコードも含まれる。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35257009/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365958-file.jpg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365958-file.jpg",
+    "fetched_at": "2026-12-25 16:27:43",
+    "ja_summary": "・セカンドストリートの通販サイトへ不正アクセスが発生\n・カード番号全桁やセキュリティコードを含む約5.4万件の個人情報が流出\n・同サイトを利用したユーザーは、カードの利用明細確認やカード会社への連絡を推奨"
+  },
+  {
+    "title": "ANA、機内Wi-Fiにスターリンク導入へ　2028年から順次、全クラス無料",
+    "link": "https://japan.cnet.com/article/35257008/",
+    "source": "CNET Japan",
+    "published": "",
+    "summary": "ANAは2028年から国内線・国際線のボーイング787型機の一部にスターリンクを導入し、全クラス無料の高速機内Wi-Fiを拡充する。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35257008/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365953-file.jpg\" /></a>",
+    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365953-file.jpg",
+    "fetched_at": "2026-12-25 16:27:43",
+    "ja_summary": "要約の生成に失敗しました。"
+  },
+  {
+    "title": "ゴールドマン・サックスは2027年もメモリー価格高騰を予測…AIブームでパソコンやスマホがさらに値上がり",
+    "link": "https://www.businessinsider.jp/article/2612-goldman-sachs-ai-inflation-computers-smartphones-prices/",
+    "source": "Business Insider Japan",
+    "published": "Fri, 25 Dec 2026 01:30:00 GMT",
+    "summary": "ゴールドマン・サックスのエコノミストであるデビッド・メリクルは、AIインフラの整備が引き続き電子機器の価格を押し上げ、2027年にはパソコンの価格がさらに10％上昇する可能性があると述べています。",
+    "image": "https://media.loom-app.com/loom/2026/12/23/722a333e-460f-4581-8211-834a1c9a5070/original.jpg?w=1200",
+    "fetched_at": "2026-12-25 16:27:43",
+    "ja_summary": "・AI需要の拡大に伴い、2027年までメモリー価格の高騰が続く見通し。\n・電子機器の製造コスト増により、パソコン価格はさらに10％上昇する可能性がある。\n・AIインフラ整備が今後も家電や端末の価格を押し上げる要因となる。"
+  },
+  {
+    "title": "経産省がサカナAIに最大220億円",
+    "link": "https://news.yahoo.co.jp/pickup/6607557?source=rss",
+    "source": "Yahoo!ニュース IT・科学",
+    "published": "Fri, 25 Dec 2026 04:42:00 GMT",
+    "summary": "",
+    "image": "https://s.yimg.jp/images/news-web/versions/20261225-3c79bfb/all/images/ogp_default.png",
+    "fetched_at": "2026-12-25 16:27:44",
+    "ja_summary": "・経済産業省がAIスタートアップ「サカナAI」に対し、最大220億円の支援を決定。\n・生成AIの開発基盤強化と計算資源の確保を目的とした支援プログラムの一環。\n・次世代AIモデルの国産化を目指し、日本の競争力向上を加速させる狙い。"
+  },
+  {
+    "title": "AIエージェント普及で「誰が責任を負うのか」が問われる--2027年予測",
+    "link": "https://japan.zdnet.com/article/35257006/",
+    "source": "ZDNET Japan",
+    "published": "",
+    "summary": "オープンテキストは、2027年のAIエージェントとテクノロジーに関する4つの予測を発表した。日本法人の代表取締役社長である三浦デニース氏が、AIの進化がソフトウェア開発、企業のガバナンス、データ管理、業務プロセスにもたらす変化を予測した。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35257006/\"><img src=\"https://japan.zdnet.com/storage/2026/12/25/fdc56965e4f9c61b62d2cab945235452/t/184/138/d/20261225_adobestock_242229794_1280x960.jpg\" /></a>",
+    "image": "https://japan.zdnet.com/storage/2026/12/25/fdc56965e4f9c61b62d2cab945235452/t/184/138/d/20261225_adobestock_242229794_1280x960.jpg",
+    "fetched_at": "2026-12-25 16:27:45",
+    "ja_summary": "・オープンテキストが2027年に向けたAIエージェント活用の未来予測を発表。\n・AIの自律化に伴い、開発やガバナンスにおける「責任の所在」が重要課題となる。\n・ソフトウェア開発やデータ管理など、企業の業務プロセス全体で変革が求められる。"
+  },
+  {
+    "title": "レノボ、AI共創ハッカソンの受賞結果を発表--エッジAI活用で現場の課題解決に",
+    "link": "https://japan.zdnet.com/article/35257007/",
+    "source": "ZDNET Japan",
+    "published": "",
+    "summary": "レノボ・エンタープライズ・ソリューションズは、AIを活用した現場の課題解決と社会実装を目指す共創ハッカソン「Lenovo AI Innovation Challenge」の第2回受賞結果を発表した。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35257007/\"><img src=\"https://japan.zdnet.com/storage/2026/06/01/9bd0571877ac1f80789f507515f2c07e/t/184/138/d/260601_office_as_1280_1842511410.jpg\" /></a>",
+    "image": "https://japan.zdnet.com/storage/2026/06/01/9bd0571877ac1f80789f507515f2c07e/t/184/138/d/260601_office_as_1280_1842511410.jpg",
+    "fetched_at": "2026-12-25 16:27:45",
+    "ja_summary": "・レノボが「Lenovo AI Innovation Challenge」第2回の受賞結果を発表。\n・エッジAI技術を活用し、現場の課題解決や社会実装を目指す取り組み。\n・AI共創を通じて、実務的なビジネス課題の解決を推進する。"
+  },
+  {
+    "title": "[PR]AI で成果を出す段階へ ―― ロッテとマクロミルに学ぶ、データと内製を軸にした基盤づくり",
+    "link": "https://japan.zdnet.com/extra/googlecloud-agentic-infra-tu01/35255831/",
+    "source": "ZDNET Japan",
+    "published": "",
+    "summary": "生成 AI の活用を経営成果につなげ、長年蓄積した技術負債を解消するには何が必要か。Google Cloud を活用したロッテホールディングスとマクロミルの事例から、AI 時代のデータ基盤構築と内製化のポイントを探る。\n\n<br clear=\"left\" /><a href=\"https://japan.zdnet.com/extra/googlecloud-agentic-infra-tu01/35255831/\"><img src=\"https://japan.zdnet.com/storage/2026/12/09/182eeef82ca0e147ba9822614adfe96f/t/184/138/d/thumb_googlecloud-agentic-infra_1280.jpg\" /></a>",
+    "image": "https://japan.zdnet.com/storage/2026/12/09/182eeef82ca0e147ba9822614adfe96f/t/184/138/d/thumb_googlecloud-agentic-infra_1280.jpg",
+    "fetched_at": "2026-12-25 16:27:45",
+    "ja_summary": "・生成AIを経営成果に結びつけるためのデータ基盤構築と内製化の重要性を解説。\n・ロッテとマクロミルの事例を通じ、技術負債を解消しAI活用を加速させる手法を提示。\n・Google Cloudを活用した、AI時代に適応するビジネス基盤づくりのポイントを紹介。"
+  },
+  {
+    "title": "「ChatGPT」の新音声モデル「GPT-Live-1.2」、その実力をチェック",
+    "link": "https://japan.zdnet.com/article/35256991/",
+    "source": "ZDNET Japan",
+    "published": "",
+    "summary": "「聞く・話す・見る」を同時にこなす新たな音声モデル「GPT-Live-1.2」が「ChatGPT」モバイルアプリのライブモードに追加された。ライブ映像や画面共有が可能になったこの新機能の実力を、実際に試用して評価した。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35256991/\"><img src=\"https://japan.zdnet.com/storage/2026/12/25/096331666f9339e6a4567e02172d5d41/t/184/138/d/Figure-Top-5-ways-ChatGPTs-live-video-mode-can-help-you-by-watching-what-you-see-or-do_1280.jpg\" /></a>",
+    "image": "https://japan.zdnet.com/storage/2026/12/25/096331666f9339e6a4567e02172d5d41/t/184/138/d/Figure-Top-5-ways-ChatGPTs-live-video-mode-can-help-you-by-watching-what-you-see-or-do_1280.jpg",
+    "fetched_at": "2026-12-25 16:27:45",
+    "ja_summary": "・ChatGPTアプリに「聞く・話す・見る」を同時に行う新音声モデル「GPT-Live-1.2」が追加された。\n・ライブ映像や画面共有を活用し、リアルタイムでの状況判断や対話が可能になった。\n・実際の試用を通じ、進化した対話能力やマルチモーダル機能の実力が検証されている。"
+  },
+  {
+    "title": "シスコ日本法人社長が語る「AI時代を支える重要インフラ」とは",
+    "link": "https://japan.zdnet.com/article/35256974/",
+    "source": "ZDNET Japan",
+    "published": "",
+    "summary": "今回は、シスコシステムズ 社長執行役員 濱田義之氏と、NEC 執行役 Corporate EVP 兼 CAXO 小玉浩氏の「明言」を紹介する。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35256974/\"><img src=\"https://japan.zdnet.com/storage/2026/12/25/5d47390bb0513a8d890caeadeb26a27f/t/184/138/d/20261225_matsuoka_1280x960.jpg\" /></a>",
+    "image": "https://japan.zdnet.com/storage/2026/12/25/5d47390bb0513a8d890caeadeb26a27f/t/184/138/d/20261225_matsuoka_1280x960.jpg",
+    "fetched_at": "2026-12-25 16:27:45",
+    "ja_summary": "・シスコとNECの経営層が、AI時代を支える重要インフラのあり方について対談。\n・爆発的に増大するAIのデータ負荷に耐えうる、強固なネットワーク基盤の重要性を強調。\n・日本企業がAIを活用する上で不可欠となる技術と戦略の要点を解説。"
+  },
+  {
+    "title": "政府のAI利用、エージェントの実行が1日4万6720回で対話型チャットを初めて上回る　デジタル庁「源内」、利用者は18万人中3.6万人",
+    "link": "https://www.techno-edge.net/article/2026/12/25/6169.html",
+    "source": "TechnoEdge",
+    "published": "Fri, 25 Dec 2026 15:36:22 +0900",
+    "summary": "デジタル庁は、政府職員向けの生成AI環境「源内」で、AIエージェントの実行回数が通常の対話型チャットを初めて上回ったと発表しました。一方、11月に源内を使った職員は約18万人中3.6万人で、利用の拡大が課題です。",
+    "image": "https://www.techno-edge.net/imgs/rss/37395.jpg",
+    "fetched_at": "2026-12-25 16:27:46",
+    "ja_summary": "・政府のAI「源内」で、AIが自律的に作業する「エージェント実行」が対話型利用を初めて上回った。\n・利用者数は全職員18万人中3.6万人にとどまり、普及の拡大が今後の課題。"
+  },
+  {
+    "title": "DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox）",
+    "link": "https://www.techno-edge.net/article/2026/12/25/6165.html",
+    "source": "TechnoEdge",
+    "published": "Fri, 25 Dec 2026 13:23:58 +0900",
+    "summary": "DRM解除やテキスト抽出をせず、画面上の電子書籍をリアルタイム翻訳して読む仕組みを自作した記事。Macアプリ「SkyOne」がAppleのVisionでOCRし、Tailscale経由のローカルLLM（Gemma 4 26B）で訳文を生成、透明な窓で元の位置に重ねる。音声でのページめくりやChrome拡張にも対応し、二段組みや改ページ跨ぎ、訳文ログ保存まで実装。癖の少ない訳で原書を快適に読めるようにした。",
+    "image": "https://www.techno-edge.net/imgs/rss/37384.jpg",
+    "fetched_at": "2026-12-25 16:27:46",
+    "ja_summary": "・Macアプリ「SkyOne」とローカルLLMを組み合わせ、DRM解除なしでKindleの原書をリアルタイム翻訳する環境を自作。\n・画面をOCRで認識し、透明ウィンドウ上に訳文を重ねることで、原書のレイアウトを崩さず快適な読書を実現。\n・音声操作や訳文ログ保存にも対応し、技術を駆使して外国語書籍の読解ハードルを大幅に下げた。"
+  },
+  {
+    "title": "第7回先進的AI利活用アドバイザリーボードの開催情報や会議資料を掲載しました",
+    "link": "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b",
+    "source": "デジタル庁",
+    "published": "Fri, 25 Dec 2026 15:03:50 +0900",
+    "summary": "",
+    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+    "fetched_at": "2026-12-25 16:27:47",
+    "ja_summary": "第7回「先進的AI利活用アドバイザリーボード」の開催情報および会議資料が公開された。\nAIの先進的な利活用に関する最新の議論内容や資料が、公式サイトにて閲覧可能となっている。"
+  },
+  {
+    "title": "ガバメントAI 源内に関するアプリ解説動画を掲載しました",
+    "link": "https://www.digital.go.jp/policies/genai",
+    "source": "デジタル庁",
+    "published": "Fri, 25 Dec 2026 15:00:00 +0900",
+    "summary": "",
+    "image": "https://www.digital.go.jp/assets/contents/node/basic_page/field_thumbnail_image/cef0122b-0598-47f8-8a48-dc2c57d407c1/d8639adc/kv_gennai_260216.png",
+    "fetched_at": "2026-12-25 16:27:47",
+    "ja_summary": "行政のAI活用を支援する「ガバメントAI 源内」の解説動画が公開されました。\n自治体や官公庁職員向けに、同サービスの機能や活用方法を解説しています。\n詳細は公式サイトから確認可能です。"
+  },
+  {
+    "title": "ガバメントAI 源内におけるAIエージェント等の利用状況を公表します",
+    "link": "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442",
+    "source": "デジタル庁",
+    "published": "Fri, 25 Dec 2026 13:27:19 +0900",
+    "summary": "",
+    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+    "fetched_at": "2026-12-25 16:27:47",
+    "ja_summary": "・デジタル庁は、政府業務におけるAIエージェント等の利用実態を調査し、その活用状況を初めて公表した。\n・現状では議事録作成や資料作成の補助が中心だが、今後さらなる業務効率化に向けた導入拡大を目指す。\n・利用ガイドラインの整備を進め、安全かつ効果的に行政運営へAIを実装する方針。"
+  },
+  {
+    "title": "AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の議事録を掲載しました",
+    "link": "https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e",
+    "source": "デジタル庁",
+    "published": "Thu, 24 Dec 2026 15:00:00 +0900",
+    "summary": "",
+    "image": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+    "fetched_at": "2026-12-25 16:27:48",
+    "ja_summary": "・政府がAI時代の自動運転に関する社会的ルールの策定に向けた議論を進行中。\n・第7回サブワーキンググループの議事録が公式サイトに公開された。\n・自動運転普及に伴う責任の所在や安全基準などの詳細が議論されている。"
+  },
+  {
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI",
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&amp;h=900&amp;fit=fill",
+    "fetched_at": "2026-12-25 16:27:49",
+    "ja_summary": "・AIを活用し、フル編集可能なアニメーションを制作・微調整する技術を紹介\n・アーティストの表現力を拡張する新たな制作ワークフローを提示\n・アニメーション制作の効率化と高度な編集機能の両立を実現"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill",
+    "fetched_at": "2026-12-25 16:27:50",
+    "ja_summary": "・OpenAIがAIエージェント同士の連携による予期せぬ創造的・社会的な振る舞いを調査。\n・AIの自律的な行動がもたらす影響を分析し、安全性と制御のあり方を模索。\n・AIの高度化に伴う「アライメント（整合性）」課題の解決を目指す研究。"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI",
+    "published": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill",
+    "fetched_at": "2026-12-25 16:27:50",
+    "ja_summary": "金融特化型ChatGPTに最新AI「GPT-6.3 Astra」を搭載。\n推論能力と検索精度が向上し、企業スクリーニングやデータ分析がより高精度に。\n専門業務の効率化を支援する金融専門の分析ツールとして進化。"
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI",
+    "published": "Tue, 22 Dec 2026 12:00:00 GMT",
+    "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill",
+    "fetched_at": "2026-12-25 16:27:50",
+    "ja_summary": "・OpenAIはAIモデルの学習開始や停止を判断する「安全ケース」の評価手法を公開した。\n・各チームはモデルの「整合性（アライメント）」「封じ込め」「監視体制」を厳格に審査する。\n・AI開発における安全基準を明確化し、リスク管理の透明性を高める狙いがある。"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI",
+    "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "summary": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&amp;h=900&amp;fit=fill",
+    "fetched_at": "2026-12-25 16:27:50",
+    "ja_summary": "・OpenAIがカナダのトロントに新オフィスを開設し、現地採用を開始。\n・カナダ企業における在庫管理や財務書類レビューでのAI活用事例を紹介。"
+  },
+  {
+    "title": "Updating Claude’s constitution",
+    "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "source": "Anthropic (News)",
+    "published": "Mon, 21 Dec 2026 00:00:00 +0000",
+    "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+    "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+    "fetched_at": "2026-12-25 16:27:50",
+    "ja_summary": "Claudeの目指す性格・行動指針を記した「憲法」を更新しました。\nこれにより、AIの振る舞いをより良くする訓練が行われます。"
+  },
+  {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source": "Anthropic (News)",
+    "published": "Mon, 21 Dec 2026 00:00:00 +0000",
+    "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+    "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+    "fetched_at": "2026-12-25 16:27:51",
+    "ja_summary": "・高性能AI「Claude 5.6」シリーズを発表。\n・最上位モデル「Opus」は複雑なプログラミングや高度な分析能力を強化。\n・中位モデル「Sonnet」は日常的な文書作成やバグ修正の品質を向上。"
+  },
+  {
+    "title": "Expanding our safeguards on AI research",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Anthropic (News)",
+    "published": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop",
+    "fetched_at": "2026-12-25 16:27:51",
+    "ja_summary": "・Anthropic社は、次世代モデル「Opus」の事前学習研究を一時停止する。\n・AI研究の急速な進展に伴う安全性を確保するため、開発スピードを抑制する方針。\n・リスク管理体制を強化し、より慎重なAI開発モデルへと移行する。"
+  },
+  {
+    "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
+    "link": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
+    "source": "Zenn Trends",
+    "published": "Fri, 25 Dec 2026 05:23:37 GMT",
+    "summary": "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の25日目、最終日の記事です。 AI がコードを書くようになったいま、エンジニアはどんなキャリアを描けばよいのか。計算機の歴史を手がかりに考えます。 「コンピュータ」は、もともと機械の名前ではなく、計算をする人を指す言葉でした。 1940年代、NASA の前身の研究所には、航空研究の膨大なデータを手作業で計算する女性たちの部署がありました。その部署を率いたのが、数学者のドロシー・ヴォーンです。映画『ドリーム』（原題 Hidden Figures）で知った方もいるかもしれません。計算の腕は確か...",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--JV3W7n18--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AE%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25AE%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%25AA%25E3%2582%25A2%25E3%2582%2592%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%253A%2520%25E8%25A8%2588%25E7%25AE%2597%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%259F%25E4%25BA%25BA%25E9%2596%2593%25E3%2581%25AF%25E3%2580%2581%25E4%25BD%2595%25E3%2582%2592%25E3%2581%2599%25E3%2582%258B%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:DeepGroove%25E5%25B1%25B1%25E6%259C%25AC%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY2NjJhOTMwYjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Deep%2520Groove%2520Product%2520%2526...%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzYzYmE1MmY0NzUuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "fetched_at": "2026-12-25 16:27:51",
+    "ja_summary": "AIがコードを書く現代において、エンジニアは「計算者」から「何を行う存在」へ変化すべきか、歴史的背景を紐解きながら考察。\n単なる作業者ではなく、技術の進化と共に人間が担うべき新たな役割とキャリアのあり方を問いかける。\n『ドリーム』で描かれた計算者たちの歴史を教訓に、AI時代のエンジニアとしての本質的な価値を再定義する。"
+  },
+  {
+    "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
+    "link": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
+    "source": "Zenn Trends",
+    "published": "Thu, 24 Dec 2026 23:38:58 GMT",
+    "summary": "English Version is here みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の機会に書きます。」と書きました。非エンジニアが本番にPRを出す話でも、toCのサービスに広げる話は別記事に回していました。 今回は、その続きの一部です。いま、お客さま向けの既存のECサービスを、...",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--6Vl5ST9R--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A7%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%258C%25E9%2580%259F%25E3%2581%258F%25E3%2581%25AA%25E3%2582%258B%25E3%2581%25BB%25E3%2581%25A9%25E3%2580%2581%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%258C%25E8%25A9%25B0%25E3%2581%25BE%25E3%2582%258B%2520%25E2%2594%2580%25E2%2594%2580%2520AI%25E5%2589%258D%25E6%258F%2590%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%2583%25E3%2581%25ABTiDB%25E3%2582%2592%25E9%2581%25B8%25E3%2582%2593%25E3%2581%25A0%25E7%2590%2586%25E7%2594%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E8%25BE%25BB%2520%25E4%25BA%25AE%25E4%25BD%2591%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzkxZjY1NmYzNDQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25A8%25E3%2582%25A2%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25BC%25E3%2583%2583%25E3%2583%2588%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EyNzdkMDFjYWQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "fetched_at": "2026-12-25 16:27:52",
+    "ja_summary": "・AIによる開発速度向上でボトルネックとなった「確認工程」の解決が急務となった。\n・停止が許されないtoC向けサービスの開発環境として、高い信頼性と可用性を持つTiDBを採用した。\n・AI前提の高速な開発サイクルを維持しつつ、安定稼働を両立させる体制構築を目指す。"
+  },
+  {
+    "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
+    "link": "https://zenn.dev/mattn/articles/162d0bfd272384",
+    "source": "Zenn Trends",
+    "published": "Thu, 24 Dec 2026 15:00:06 GMT",
+    "summary": "この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's UTF-8 encoding, even when the literal uses a hexadecimal or octal escape ... strconv.Unquote が今まで間違った答え...",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--S59LM6-f--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Go%25201.28%2520%25E3%2581%25A7%25E7%25AD%2594%25E3%2581%2588%25E3%2581%258C%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258B%25E3%2580%2581%25E5%25B0%258F%25E3%2581%2595%25E3%2581%25AA%25E5%25A4%2589%25E6%259B%25B4%25E3%2581%25AE%25E8%25A9%25B0%25E3%2582%2581%25E5%2590%2588%25E3%2582%258F%25E3%2581%259B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:mattn%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IwYjA3ZWIzODAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "fetched_at": "2026-12-25 16:27:52",
+    "ja_summary": "Go 1.28で`strconv.Unquote`の挙動が修正され、シングルクォートで囲まれたルーンリテラルを正しくデコードできるようになりました。\nエスケープ処理を含む文字列の解釈が正確になり、これまでの誤った出力が解消されます。\n既存のコードで該当処理を利用している場合は、動作の変化に注意が必要です。"
+  },
+  {
+    "title": "育児を手助けする AI エージェントを作成してみた",
+    "link": "https://zenn.dev/yutakon/articles/2cf328e57dd785",
+    "source": "Zenn Trends",
+    "published": "Thu, 24 Dec 2026 07:08:37 GMT",
+    "summary": "昨年の「MEKIKI X AI ハッカソンもぐもぐ勉強会 Advent Calendar 2025」に続き、今年もアドベントカレンダー「AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026」を実施します。この記事は24日目の記事です！ まずは、メリークリスマス さて、 「赤ちゃんが寝たので、少しゲームをしてもいいだろうか？」 育児や家事の合間に、自分の時間を取りたいと思うことがあります。ただ、その判断には、赤ちゃんの様子だけでなく、残っている家事や家族の予定も関係します。 育児記録を確認し、カレンダーを開き、やり残した家事を思い出す。情報はそ...",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--o6tQnjVd--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%2582%25B2%25E5%2585%2590%25E3%2582%2592%25E6%2589%258B%25E5%258A%25A9%25E3%2581%2591%25E3%2581%2599%25E3%2582%258B%2520AI%2520%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2582%2592%25E4%25BD%259C%25E6%2588%2590%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yuta%2520Kondo%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VkNDU0YTljY2MuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+    "fetched_at": "2026-12-25 16:27:52",
+    "ja_summary": "育児中の限られた時間を有効活用するため、育児記録や家事、予定を統合して状況を判断し、自由時間を提案するAIエージェントを開発。複雑なタスク管理を自動化し、親の心理的・時間的負担を軽減する仕組みを解説している。"
+  },
+  {
+    "title": "はてなサマーインターンシップ2026 AIエージェント 講義資料",
+    "link": "https://speakerdeck.com/hatena/internship-2026-ai-agent",
+    "source": "Speaker Deck (Tech)",
+    "published": "2026-12-24T01:44:32-05:00",
+    "summary": "https://hatena.co.jp/recruit/intern/2026",
+    "image": "https://files.speakerdeck.com/presentations/ce7732c4b58f4ee0ba849cda507a6882/preview_slide_0.jpg?41880670",
+    "fetched_at": "2026-12-25 16:27:53",
+    "ja_summary": "・はてなサマーインターンシップ2026の「AIエージェント」に関する講義資料が公開された。\n・AIエージェントの概念や実装、活用方法についての技術的知見を学べる内容。\n・次世代のエンジニア育成に向けた、同社の高い技術教育水準を把握できる。"
+  },
+  {
+    "title": "Oracle Integration概要",
+    "link": "https://speakerdeck.com/oracle4engineer/oracleintegration-overview",
+    "source": "Speaker Deck (Tech)",
+    "published": "2026-12-24T00:48:14-05:00",
+    "summary": "Oracle Integrationは、クラウドやオンプレミスのアプリケーション、データ、サービスを連携し、ビジネスプロセスの自動化を支援するクラウド統合プラットフォーム（iPaaS）です。\n本資料では、Oracle Integrationの基本機能と特長をはじめ、ローコードによる統合フローの開発、豊富な接続アダプタ、ハイブリッド環境への対応、運用・監視機能などをご紹介します。\nさらに、生成AIを活用した開発・運用支援、MCPサーバー／MCP GatewayによるAIエージェントと企業システムの連携、Human in the Loopなど、AI時代の新たな活用方法についても解説します。\nプロセス自動化、RPA、B2B連携、ファイル連携などの関連機能に加え、価格体系や構成例も掲載しています。\nOracle Integrationの全体像を理解したい方、アプリケーション統合や業務自動化を検討している方に向けた概要資料です。\n※本資料は2026年12月時点の情報に基づいています。機能の提供状況、対応リージョン、価格などの最新情報はOracle公式サイトをご確認ください。",
+    "image": "https://files.speakerdeck.com/presentations/78c06dda8a2d46728083ff25a24960dc/preview_slide_0.jpg?41880143",
+    "fetched_at": "2026-12-25 16:27:53",
+    "ja_summary": "・Oracle Integrationは、クラウドやオンプレミス環境のデータ連携と業務自動化を実現する統合プラットフォーム（iPaaS）。\n・ローコード開発や豊富なアダプタにより効率的なシステム連携が可能で、ハイブリッド環境にも対応。\n・最新の生成AI機能やAIエージェントとの連携、プロセス自動化など、AI時代を見据えた活用機能も網羅。"
+  },
+  {
+    "title": "個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！",
+    "link": "https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d",
+    "source": "Qiita (Popular)",
+    "published": "2026-12-18T17:45:20+09:00",
+    "summary": "この記事は、[リンクアンドモチベーション Advent Calendar 2026](https://qiita.com/advent-calendar/2026/lmi)の18日目の記事です。\n\n## はじめに\n\nエンジニアは普段会社で契約しているアカウントでAIツールを使っていると思いますが、会社が契約しているものとは別に、個人的にちまちま開発したいものがある、仕事以外の場面でAIを使うなどで",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzg5MjE2NiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTczMDg1NjYyMj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MTBhM2UxZDY0MjhkYjJhNzI5OTc2M2E5OGE4YTVkY2I%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY4ZTg5MDE1NzkxNDQ3NzAxZWIyOTYzMzIwYmQzMDMwNDI4ZDFhOTdhJTJGb3JpZ2luYWwuanBnJTNGMTU0MjI0NTkwOT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz04MmY1ZjRiZDAwMDQwZWNhOTIxZjkxODgxZTg2NDRjOA%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D41eb9767a5e16908c6021a298430904a?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JTgwJThCJUU0JUJBJUJBJUU1JUE1JTkxJUU3JUI0JTg0JUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgyJThCQ2xhdWRlJUUzJTgxJUFFJUUzJTgzJTg4JUUzJTgzJUJDJUUzJTgyJUFGJUUzJTgzJUIzJUUzJTgwJTgxJUU0JUJEJTk5JUUzJTgyJTg5JUUzJTgxJTlCJUUzJTgxJUE2JUUzJTgxJUFBJUUzJTgxJTg0JUVGJUJDJTlGJUUzJTgxJUE5JUUzJTgxJTg2JUUzJTgxJTlCJUUzJTgxJUFBJUUzJTgyJTg5JUU1JThCJTlEJUU2JTg5JThCJUUzJTgxJUFCJUU0JUJEJUJGJUUzJTgxJTg0JUU1JTg4JTg3JUUzJTgyJTg5JUUzJTgxJTlCJUUzJTgyJTg4JUUzJTgxJTg2JUVGJUJDJTgxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGM5NTgzZTZkYTAxZTkwZWQ1MGE1M2EzYzA3OTYwNjY&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBHYWFrdXUmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz00ZWZjZTc3NmFlNjczY2FkNDBiN2E3YWI1N2Q1NmI2OA&amp;blend-x=242&amp;blend-y=454&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;txt64=5qCq5byP5Lya56S-44Oq44Oz44Kv44Ki44Oz44OJ44Oi44OB44OZ44O844K344On44OzIA&amp;txt-x=242&amp;txt-y=539&amp;txt-width=838&amp;txt-clip=end%2Cellipsis&amp;txt-color=%233A3C3C&amp;txt-font=Hiragino%20Sans%20W6&amp;txt-size=28&amp;s=5fa8080a2875923220b82946b5db417e",
+    "fetched_at": "2026-12-25 16:27:54",
+    "ja_summary": "・個人のClaude契約で余りがちなトークンを、自動化などで効率的に使い切る活用術を解説。\n・仕事外の開発や日常的なAI活用において、未利用枠を無駄なく消費するヒントを提供。\n・個人アカウントのポテンシャルを最大限に引き出し、元を取るための実践的なガイド。"
+  },
+  {
+    "title": "AI時代の私の勉強法",
+    "link": "https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167",
+    "source": "Qiita (Popular)",
+    "published": "2026-12-11T13:25:18+09:00",
+    "summary": "\nこの記事は、「Solve」を体現する！ Works Human Intelligence Advent Calendar 2026 の 11日目の記事です。\n\nhttps://qiita.com/advent-calendar/2026/advent-works-hi\n\n# はじめに\n\n皆さんはAIを使うようになってから、勉強を効率よくできていますか？\n\nよく聞く話として、AIを使った学習では以",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDY2NTAwJTJGMjQzMDAzMjRjODY1MmY3ZjY4MmI5NTQ0Mzg3MzFjNjU4MTFkNjJjNyUyRnhfbGFyZ2UucG5nJTNGMTc5NzE0NDAxMj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9OWMyNDlhMTc3Y2NmYjhmMTc1ZjA5YzgyZGYxYmE0Y2M%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZmMGY5ODM4NGQzMDM0Y2QwMTMwZDIyOTAxMzQzNTcxYTZlYTMyYjgxJTJGb3JpZ2luYWwuanBnJTNGMTY0NzI3NjcyOT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz0xNzNhMzdmM2JlYWU5ZDU3ODBlMmQ5OTE1N2E2YTQxZQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D578506627edf2dc81a86f3fc935833a3?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTYlOTklODIlRTQlQkIlQTMlRTMlODElQUUlRTclQTclODElRTMlODElQUUlRTUlOEIlODklRTUlQkMlQjclRTYlQjMlOTUmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz05MWEwMTAyM2Y0MWFhOGRhNjFlMmNjZGUyZWNkOWVlMw&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGl2dnZ2dnYmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz03M2NkYTg4ZTFmN2I3ZGI2MWJkZjA4MjQxN2JiNGJjMg&amp;blend-x=242&amp;blend-y=454&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;txt64=5qCq5byP5Lya56S-V29ya3MgSHVtYW4gSW50ZWxsaWdlbmNl&amp;txt-x=242&amp;txt-y=539&amp;txt-width=838&amp;txt-clip=end%2Cellipsis&amp;txt-color=%233A3C3C&amp;txt-font=Hiragino%20Sans%20W6&amp;txt-size=28&amp;s=87396d485eec9f0a692deaf67693e639",
+    "fetched_at": "2026-12-25 16:27:54",
+    "ja_summary": "・AI活用により学習効率は向上するが、表面的な理解に留まるリスクがある。\n・AIを「答えを出す道具」ではなく「思考を深める対話相手」として使うことが重要。\n・主体的に問いを立て、AIとの対話を通じて知識を定着させる実践的な学習法を提案。"
+  },
+  {
+    "title": "我々新卒エンジニアは何を伸ばせばいいのか",
+    "link": "https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff",
+    "source": "Qiita (Popular)",
+    "published": "2026-12-10T01:01:33+09:00",
+    "summary": "本記事は [セゾンテクノロジー Advent Calendar 2026](https://qiita.com/advent-calendar/2026/saison-technology) 10日目の記事です。\n\n## はじめに\n\nAIの台頭で、新卒の勉強する機会が減るという話をよく聞きます。自分も入社前から、これからどうやって自分が成長していくのか、どんな環境に身を置くといいのかを考えていまし",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzg2MDAwNiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc4ODQwMTkzNj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZTYxMzk0MjMxYzRhZDk4ODUzMDQ1OTA4ZTQ4NDc1OWQ%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZmZjU0MTVkZTJiOGQzZjdiNjhmYWQ5MWI0ZjAwNmI3OGJjZjk1NDJjJTJGb3JpZ2luYWwuanBnJTNGMTcxMTkzNzE5Nz9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz02MDJjMDM2ZWUxZDg1ODIxYmIzNWM2OWYzNjY4MTIxMg%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D22af5509adff14c218196e793b3490e0?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTg4JTkxJUUzJTgwJTg1JUU2JTk2JUIwJUU1JThEJTkyJUUzJTgyJUE4JUUzJTgzJUIzJUUzJTgyJUI4JUUzJTgzJThCJUUzJTgyJUEyJUUzJTgxJUFGJUU0JUJEJTk1JUUzJTgyJTkyJUU0JUJDJUI4JUUzJTgxJUIwJUUzJTgxJTlCJUUzJTgxJUIwJUUzJTgxJTg0JUUzJTgxJTg0JUUzJTgxJUFFJUUzJTgxJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NzM4OWUwZTg4ZjJiOGE2NjIxOGZiMmZkZjVmYTA0M2Y&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrb2tva29rbzA4MjUmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1jODlhNTAxMDczYzAzYWRmOTlmZjJlNjQ0MzQ5YTE4Yw&amp;blend-x=242&amp;blend-y=454&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;txt64=5qCq5byP5Lya56S-44K744K-44Oz44OG44Kv44OO44Ot44K444O8&amp;txt-x=242&amp;txt-y=539&amp;txt-width=838&amp;txt-clip=end%2Cellipsis&amp;txt-color=%233A3C3C&amp;txt-font=Hiragino%20Sans%20W6&amp;txt-size=28&amp;s=9015c3bf010fd2e45b9a9be98bf8d818",
+    "fetched_at": "2026-12-25 16:27:55",
+    "ja_summary": "AIの台頭により新卒の学習機会が変化する中、成長に向けた指針や身を置くべき環境について考察する。\n新人エンジニアが何を優先して学ぶべきか、キャリア戦略の重要性に焦点を当てた内容。\nエンジニアとしてのスキルアップ方法や成長戦略を模索する層へ向けた示唆を提供する。"
+  },
+  {
     "title": "新幹線を7分できれいにするのは｢まだ人間の仕事｣…車内清掃のプロ集団が\"認め合う\"チームワークと模索するAIの使い方 | ライフ | 東洋経済オンライン",
     "link": "https://toyokeizai.net/articles/-/968301?utm_source=rss&utm_medium=http&utm_campaign=link_back",
     "source": "東洋経済オンライン",
@@ -618,385 +998,5 @@
     "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjE0Njc3JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzY4MDQ1NzczP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04YTE4Y2QyY2ZkYThjMWE4OTEwZTIxMDM4OWExZWJmMA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D33abf5287547d31e063e883d2037c456?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklMjBzbG9wJUUzJTgyJTkyJUU3JTlCJUI0JUUzJTgxJTk5JUUzJTgxJUFFJUUzJTgxJUFGJUUzJTgwJTgxJUU4JTg3JUFBJUU1JTg4JTg2JUUzJTgxJThDJUUzJTgzJUEwJUUzJTgyJUFCJUUzJTgxJUE0JUUzJTgxJThGJUUzJTgxJThCJUUzJTgyJTg5JUUzJTgxJThCJUUzJTgwJTgxJUU3JTlCJUI4JUU2JTg5JThCJUUzJTgxJUFFJUUzJTgxJTlGJUUzJTgyJTgxJUUzJTgxJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OGY3YjlmNDM1NGY3MmYzYzI4NThhZjllNjk4NDJhNTI&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrc2t3dG5rJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MWRhZDZmYmQ2NjY4MTMzODA1YzMwYjZmZjJhM2M0MmM&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=b455500fa0218e7c0804983dd56568b8",
     "fetched_at": "2026-12-25 05:51:35",
     "ja_summary": "AIによる低品質なコンテンツ（AI slop）を排除する動きに対し、それが純粋な改善目的か、単なる個人の感情的な不快感に基づいているかを問い直す内容。\n過度なAI排除の動機を批判的に捉え、なぜそこまで拒絶反応を示すのかという心理的側面に焦点を当てている。"
-  },
-  {
-    "title": "近畿は店頭でスマホ比較､鳥取はAI活用に前向き？最新データで判明した｢買い物の仕方｣の意外な地域差 | ビジネス | 東洋経済オンライン",
-    "link": "https://toyokeizai.net/articles/-/962669?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-    "source": "東洋経済オンライン",
-    "published": "Thu, 24 Dec 2026 09:00:00 +0900",
-    "summary": "｢全国一律｣の戦略では成果が出ない――地域ごとに異なる消費者心理と購買行動。最新データによると､例えばAIに抵抗がないのは東京より鳥取。なぜこんな違いが？都市型モデルを地方へ横展開するだけでは通用し…",
-    "image": "https://tk.ismcdn.jp/mwimgs/3/0/1200w/img_30d10cee5a73619a30db5a8e716eecb7142122.jpg?nextgen=false",
-    "fetched_at": "2026-12-24 17:10:11",
-    "ja_summary": "・地域により消費者心理や購買行動には明確な差があり、全国一律のマーケティングは通用しない。\n・近畿は店頭での比較を重視し、鳥取はAI活用に前向きなど、都市と地方で意外な特性がある。\n・地方ごとの独自性を捉え、都市型モデルの単純な横展開ではない戦略が必要である。"
-  },
-  {
-    "title": "マイクロソフトは｢試験義務化｣､メタは｢利用制限に反対｣…AI規制で割れるテック大手5社､それぞれの言い分 | 政治・経済・投資 | 東洋経済オンライン",
-    "link": "https://toyokeizai.net/articles/-/968426?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-    "source": "東洋経済オンライン",
-    "published": "Thu, 24 Dec 2026 08:06:00 +0900",
-    "summary": "AI技術の急速な進化に伴い､安全性試験や新たな政府機関の設置など､米国では大手テクノロジー企業と議会が規制強化へ舵を切り始めています。相次ぐ提案や国際競争のなか､AIの未来をどう守るべきか―その最前…",
-    "image": "https://tk.ismcdn.jp/mwimgs/0/9/1200w/img_09ec1f84d67023458f42abd2d6b67ce9487170.jpg?nextgen=false",
-    "fetched_at": "2026-12-24 17:10:11",
-    "ja_summary": "AI規制でテック大手5社は意見が分かれている。\nマイクロソフトは安全性試験の義務化を主張する一方、メタは利用制限に反対。\nAIの未来を守るための規制強化が進む中、各社の思惑が交錯している。"
-  },
-  {
-    "title": "ホンダ、AI人材に「最大月15万円」の手当、1000人育成へ　担当者「仕事は半減するくらい効率化している」",
-    "link": "https://www.itmedia.co.jp/business/articles/2612/24/news016.html",
-    "source": "ITmedia ビジネス",
-    "published": "Thu, 24 Dec 2026 12:33:00 +0900",
-    "summary": "ホンダは2028年までにAI人材を1000人に増やす計画を掲げ、2024年から社内認定制度「Gen-AIエキスパート制度」を導入した。認定ランクに応じ最大月15万円の手当を支給している。現場での成果を担当者に聞いた。",
-    "image": "https://image.itmedia.co.jp/business/articles/2612/24/cover_news016.jpg",
-    "fetched_at": "2026-12-24 17:10:12",
-    "ja_summary": "・ホンダが2028年までにAI人材を1000人育成する計画を始動。\n・社内認定制度を導入し、ランクに応じて最大月15万円の手当を支給。\n・AI活用により業務の効率化が進み、工数が半減するなどの成果が出ている。"
-  },
-  {
-    "title": "「5億円かけた政府AI」はなぜ期待外れか？　行政DXを阻む“あいまいすぎる法律”",
-    "link": "https://www.itmedia.co.jp/business/articles/2612/24/news004.html",
-    "source": "ITmedia ビジネス",
-    "published": "Thu, 24 Dec 2026 07:00:00 +0900",
-    "summary": "法制度のデジタル化は行政実務の効率化をもたらす一方、法令の曖昧（あいまい）さや構造的な不整合を浮き彫りにする。法制度が抱える課題を整理し、デジタル化が行政裁量や行政と住民の関係にもたらす変化、その可能性とリスクを考察する。",
-    "image": "https://image.itmedia.co.jp/business/articles/2612/24/cover_news004.jpg",
-    "fetched_at": "2026-12-24 17:10:12",
-    "ja_summary": "政府がAI導入に5億円投資するも、期待外れに終わった。\n原因は、あいまいな法律や制度の不整合がデジタル化の妨げとなっていること。\n法制度のデジタル化には、行政裁量や住民との関係におけるリスクと可能性が存在する。"
-  },
-  {
-    "title": "「50代はAI研修から外しておきました」が招く損失　メルカリ・NECの現場で起こっている変化とは",
-    "link": "https://www.itmedia.co.jp/business/articles/2612/24/news021.html",
-    "source": "ITmedia ビジネス",
-    "published": "Thu, 24 Dec 2026 07:00:00 +0900",
-    "summary": "AIは若手が得意で、シニア層は苦手というイメージがある。しかし、実は部下に仕事を任せてきたシニア層の経験は、AIエージェントの活用でも強みになる。メルカリやNECの事例をもとに、シニアの力を引き出す3つの方法を考える。",
-    "image": "https://image.itmedia.co.jp/business/articles/2612/24/cover_news021.jpg",
-    "fetched_at": "2026-12-24 17:10:12",
-    "ja_summary": "・シニアはAIが苦手という思い込みは誤りであり、管理職経験はAI活用の強力な武器になる。\n・メルカリやNECの事例が示す通り、シニアをAI研修から外すことは企業にとって大きな損失である。\n・部下への指示出しに慣れた経験を活かし、シニアの強みを引き出すマネジメント体制の構築が急務。"
-  },
-  {
-    "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
-    "link": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
-    "source": "ITmedia ビジネス",
-    "published": "Thu, 24 Dec 2026 07:00:00 +0900",
-    "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。デジタル化の先に起きる「揺り戻し」と、AI時代に人間にしかできない仕事とは何なのか。細田監督に聞いた。",
-    "image": "https://image.itmedia.co.jp/business/articles/2612/24/cover_news013.jpg",
-    "fetched_at": "2026-12-24 17:10:12",
-    "ja_summary": "・AIが作る企画が面白くない理由は、単なる質の問題ではなく「制作者自身の動機」が欠けているため。\n・アニメ業界は効率化でAIを活用する一方、人間の感性や物語の根源的な価値が見直される「揺り戻し」が起きている。\n・AI時代において、人間にしかできない仕事とは、技術的な作業ではなく個人の深い動機に基づく表現である。"
-  },
-  {
-    "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
-    "link": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
-    "source": "ITmedia ビジネス",
-    "published": "Thu, 24 Dec 2026 07:00:00 +0900",
-    "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。",
-    "image": "https://image.itmedia.co.jp/business/articles/2612/24/cover_news011.jpg",
-    "fetched_at": "2026-12-24 17:10:13",
-    "ja_summary": "AIが資料作成などを担う最先端企業ほど、人間同士の直接対話が増加。\nAI時代の組織や会議のあり方、人間の役割を再考させる。\n直接対話は、AIにはない「人間的な」コミュニケーションの重要性を示唆。"
-  },
-  {
-    "title": "AI投資リスクは新局面へ　新興クラウド社債急落と米規制懸念が問う持続性 (テーマ別まとめ記事)",
-    "link": "https://business.nikkei.com/atcl/gen/19/00081/112600998/",
-    "source": "日経ビジネス 最新",
-    "published": "",
-    "summary": "生成AI（人工知能）ブームを背景に、データセンターやGPUへの巨額投資が続いている。一方で、米新興クラウドのコアウィーブの社債急落をきっかけに信用不安が意識され、ハイパースケーラーの財務負担やAI投資を支える資金循環にも懸念が広がった。米中間選挙後はデータセンター規制の強化や稼働の遅れを警戒する見方も浮上する。インフラ投資は持続できるのか、市場・企業・政策の動きを過去記事から振り返る。",
-    "image": "https://business.nikkei.com/atcl/gen/19/00081/112600998/fb.jpg",
-    "fetched_at": "2026-12-24 17:10:15",
-    "ja_summary": "・生成AI投資の過熱により、データセンター等の巨額支出や資金調達への信用不安が浮上。\n・新興クラウド企業の社債急落を機に、市場ではAI投資の持続可能性が改めて問われている。\n・米国の規制強化やインフラ稼働の遅延リスクなど、投資環境の先行きに不透明感が高まっている。"
-  },
-  {
-    "title": "安保3文書改定、中ロ動向やAI・ドローン登場で「歴史的に」　陸自定数は大幅減 (世界の今日本の将来)",
-    "link": "https://business.nikkei.com/atcl/gen/19/00179/122200366/",
-    "source": "日経ビジネス 最新",
-    "published": "",
-    "summary": "新たな国家安全保障戦略はドローン（無人機）と人工知能（AI）を極めて重視する。「無人アセット」（本誌注：ドローン）の文字が登場する回数を数えると、22年版ではわずか1回だったのに対し、26年版は23回となる。「AI」はさらに顕著に伸びており、22年版の1回に対し、26年版は90回に及ぶ。",
-    "image": "https://business.nikkei.com/atcl/gen/19/00179/122200366/fb.jpg",
-    "fetched_at": "2026-12-24 17:10:17",
-    "ja_summary": "・安保3文書の改定で、AIやドローン（無人アセット）の活用が戦略の中核に格上げされた。\n・関連記述は数年前から劇的に増加しており、防衛装備の無人化・知能化が加速している。\n・AI・ドローン導入の一方で、陸上自衛隊の定数は大幅削減される見通し。"
-  },
-  {
-    "title": "マッキンゼー、フィジカルAI支援でアクセンチュア対抗　「国内10社と連携」 (フィジカルAI　工場革命)",
-    "link": "https://business.nikkei.com/atcl/gen/19/00930/121800011/",
-    "source": "日経ビジネス 最新",
-    "published": "",
-    "summary": "フィジカルAIで先行する米中勢に、日本企業はどう挑むべきか。米マッキンゼーの日本法人は同領域のコンサルに参入し、十数社との連携でアクセンチュアなど競合に対抗する。幹部に日本のフィジカルAIの勝ち筋と同社の戦略を聞いた。",
-    "image": "https://business.nikkei.com/atcl/gen/19/00930/121800011/fb.jpg",
-    "fetched_at": "2026-12-24 17:10:18",
-    "ja_summary": "・マッキンゼーが日本で「フィジカルAI（工場等の物理空間へのAI導入）」コンサルに本格参入。\n・国内十数社と連携し、先行する米中勢やアクセンチュアに対抗する体制を構築。\n・製造業等の現場におけるAI活用を推進し、日本企業の競争力強化を目指す。"
-  },
-  {
-    "title": "NTTデータ、AIでCOBOLをJavaに　「可変状態」へリビルド、モダナイズ推進",
-    "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401543/",
-    "source": "日経クロステック 総合",
-    "published": "",
-    "summary": "NTTデータは、COBOLなどで開発されたレガシーシステムを生成AI（人工知能）を使ってモダナイズするサービス「クリーンモダナイゼーション」を提供開始した。AIで既存システムの業務仕様を復元し、保守しやすい構造へ再設計したうえでJavaアプリケーションを生成する。",
-    "image": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401543/topm.jpg?20220512",
-    "fetched_at": "2026-12-24 17:10:20",
-    "ja_summary": "・NTTデータが生成AIを活用し、古いCOBOL言語をJavaへ自動変換するサービスを開始。\n・AIが既存システムの仕様を復元し、保守性の高い最新構造へ再設計を行う。\n・レガシーシステムの刷新を効率化し、企業のモダナイゼーションを推進する。"
-  },
-  {
-    "title": "AWSが業務AIにオフィス機能追加　米マイクロソフトの牙城に挑む",
-    "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401544/",
-    "source": "日経クロステック 総合",
-    "published": "",
-    "summary": "米アマゾン・ウェブ・サービス（AWS）は業務向けAI（人工知能）サービス「AWS Quick」にオフィスソフト機能を追加した。文書作成の「Quick Docs」や表計算の「Quick Sheets」、プレゼン資料作成の「Quick Slides」を2026年12月から2027年1月にかけて、プレビュー版として順次提供していく。",
-    "image": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401544/topm.jpg?20220512",
-    "fetched_at": "2026-12-24 17:10:20",
-    "ja_summary": "・AWSが業務AIサービスに文書作成、表計算、プレゼン資料作成のオフィス機能を新設。\n・2026年12月から順次プレビュー版を提供し、米マイクロソフトの市場に本格参入する。"
-  },
-  {
-    "title": "富士通がLLMを変換する新技術　サーバー構築時GPUを10分の1に",
-    "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401545/",
-    "source": "日経クロステック 総合",
-    "published": "",
-    "summary": "富士通は2026年12月4日、新しいAI（人工知能）アーキテクチャーおよびモデル変換技術「Fujitsu Kozuchi Parallel Hierarchical Operation for Top-down Networks（Fujitsu Kozuchi PHOTON」を発表した。",
-    "image": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/121401545/topm.jpg?20220512",
-    "fetched_at": "2026-12-24 17:10:21",
-    "ja_summary": "・富士通がAIモデルの変換技術「PHOTON」を発表\n・サーバー構築時のGPU必要量を従来の10分の1に削減可能\n・AI開発のコスト削減と環境負荷低減を実現する新技術"
-  },
-  {
-    "title": "Notta、サービス停止から復旧　有料ユーザーに7日間の延長補償",
-    "link": "https://www.watch.impress.co.jp/docs/news/2167699.html",
-    "source": "Impress Watch",
-    "published": "",
-    "summary": "AIボイスレコーダーなどを展開するNottaは、12月に発生したサービス停止について、調査の進捗やセキュリティ対策、利用者への補償内容を発表した。同社ではシステムに対する外部からの攻撃を検知したため12月20日からサービスを一時停止したしていたが、主要サービスは22日5時24分に復旧。現時点で、録音や画面録画、文字起こしデータへの影響や外部への漏えいは確認されていないという。",
-    "image": "https://www.watch.impress.co.jp/img/ipw/list/2167/699/notta01.jpg",
-    "fetched_at": "2026-12-24 17:10:24",
-    "ja_summary": "AIボイスレコーダーのNotta、サイバー攻撃によるサービス停止から復旧。\n録音データ等への影響や情報漏洩は確認されず、有料ユーザーには7日間の補償を提供。\n今後、セキュリティ対策を強化し、再発防止に努める。"
-  },
-  {
-    "title": "Claude、Webサイトのログイン情報を保存可能に 米国で",
-    "link": "https://www.watch.impress.co.jp/docs/news/2167629.html",
-    "source": "Impress Watch",
-    "published": "",
-    "summary": "Anthropicは、AIアシスタント「Claude」にWebサイトのログイン情報を保存する機能を追加した。ユーザーに代わってWebサイトにログインし、作業を継続できる。米国のPro、Max、Ultraプランを対象に、ベータ版として順次提供する。",
-    "image": "https://www.watch.impress.co.jp/img/ipw/list/2167/629/a01.jpg",
-    "fetched_at": "2026-12-24 17:10:24",
-    "ja_summary": "・AI「Claude」にWebサイトのログイン情報を保存・代行入力する機能が追加。\n・ユーザーに代わって自動ログインし、スムーズな作業継続を支援。\n・まずは米国の有料プラン（Pro、Max、Ultra）からベータ版として順次提供開始。"
-  },
-  {
-    "title": "子どもの写真、SNSに載せて大丈夫?　AI時代に親が知っておくべきリスク",
-    "link": "https://www.watch.impress.co.jp/docs/topic/2166555.html",
-    "source": "Impress Watch",
-    "published": "",
-    "summary": "クリスマスに帰省、お正月の初詣と、年末年始は子どもの写真を撮る機会が一気に増える時期です。久しぶりに会った祖父母との一枚を、SNSに載せたくなる人も多いでしょう。ただ、生成AIの普及によって、写真1枚でできることはこの数年で大きく変わりました。これまでと同じ感覚で投稿して大丈夫なのか、改めて考えてみます。",
-    "image": "https://www.watch.impress.co.jp/img/ipw/list/2166/555/sr00.jpg",
-    "fetched_at": "2026-12-24 17:10:25",
-    "ja_summary": "・年末年始は子どもの写真をSNSに投稿する機会が増えるが、リスク管理の再考が必要。\n・生成AIの普及により、公開した写真が悪用される可能性が以前より格段に高まっている。\n・安易な投稿は避け、子どもの将来的なプライバシーと安全を守る意識を持つべきである。"
-  },
-  {
-    "title": "メルカリモバイル、6月30日サービス終了--「利用状況などから総合的に判断」　2年余りで幕",
-    "link": "https://japan.cnet.com/article/35256955/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "メルカリは12月24日、MVNOサービス「メルカリモバイル」を2027年6月30日で終了すると発表した。新規契約の受け付けは12月24日午後4時に終了した。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35256955/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365781-file.jpeg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365781-file.jpeg",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・メルカリが提供するMVNOサービス「メルカリモバイル」が2027年6月30日に終了する。\n・サービス終了の決定に伴い、新規契約の受け付けは12月24日をもって停止した。\n・利用状況などを踏まえ、サービス継続が困難と判断された。"
-  },
-  {
-    "title": "じゃんぱら、個人情報78万件が流出　一部に口座番号や本人確認書類の番号も",
-    "link": "https://japan.cnet.com/article/35256953/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "中古スマートフォンやパソコンの買い取り・販売を手がけるじゃんぱらは12月23日、不正アクセスにより、顧客や従業員の個人情報計78万673件が流出したと発表した。一部の顧客の銀行口座番号や本人確認書類の番号も含まれる。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35256953/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365777-file.jpg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365777-file.jpg",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・中古販売の「じゃんぱら」で不正アクセスが発生し、顧客や従業員など約78万件の個人情報が流出。\n・流出した情報には、一部の顧客の銀行口座番号や本人確認書類の番号も含まれる。\n・同社は12月23日に事態を公表し、現在詳細な調査を進めている。"
-  },
-  {
-    "title": "テスラがハンドル・ペダルなしの「Cybercab」を個人に初納車　自律走行で家に到着",
-    "link": "https://japan.cnet.com/article/35256949/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "テスラは、ハンドルやペダルを備えない2人乗り自動運転車「Cybercab」を初めて外部の個人顧客へ納車した。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35256949/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1352199-file.jpg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1352199-file.jpg",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "テスラがハンドルとペダルを排除した自動運転車「Cybercab」を、初めて一般顧客へ納車した。\n完全自律走行により、運転操作なしで目的地へ移動できる車両の実用化が始まった。"
-  },
-  {
-    "title": "楽天証券「iSPEED」、iOS18未満のiPhoneで利用不可に　12月24日夕方から",
-    "link": "https://japan.cnet.com/article/35256951/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "楽天証券は12月24日、同日夕方から、iOSまたはiPadOSのバージョンが18未満の端末で「iSPEED」など4つのアプリが使えなくなると発表した。すでにインストールしている場合も利用できなくなる。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35256951/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365768-file.jpg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365768-file.jpg",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・12月24日夕方以降、iOS 18未満のiPhone/iPadで楽天証券のアプリ「iSPEED」等が利用不可に。\n・OSをアップデートしていない端末では、インストール済みでも使用できなくなる。\n・該当するユーザーは、速やかにiOS 18以上への更新が必要。"
-  },
-  {
-    "title": "楽天ペイ、iOS 26未満のiPhoneで残高のチャージと送付を停止",
-    "link": "https://japan.cnet.com/article/35256946/",
-    "source": "CNET Japan",
-    "published": "",
-    "summary": "楽天ペイメントは12月24日に更新したお知らせで、iOS 26未満の端末ではスマートフォン決済アプリ「楽天ペイ」で残高のチャージと他の利用者への送付を停止していると明らかにした。<br clear=\"left\" /><a href=\"https://japan.cnet.com/article/35256946/\"><img src=\"https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365759-file.jpeg\" /></a>",
-    "image": "https://japan.cnet.com/storage/thumbnails/thumb-184xauto-1365759-file.jpeg",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・iOS 16未満のiPhoneで楽天ペイの残高チャージと送金機能が利用不可に。\n・該当する端末を使用している場合、OSのアップデートが必要。\n・楽天ペイメントが12月24日付の更新で告知。"
-  },
-  {
-    "title": "「自分が解く」から「チームで価値を生む」へ。タイ駐在7年半で見えたリーダーシップの本質",
-    "link": "https://www.businessinsider.jp/article/2612-abeam-global-delivery-model/",
-    "source": "Business Insider Japan",
-    "published": "Thu, 24 Dec 2026 08:00:00 GMT",
-    "summary": "アビームコンサルティングの新たなチーム組成とAI活用のあり方を、タイオフィス駐在を経てグローバルデリバリーモデル変革を推進する渡邊政彦氏に聞きます。",
-    "image": "https://media.loom-app.com/loom/2026/12/17/32e1b27b-5f67-405f-be69-18b627d49b69/original.jpg?w=1200",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・タイ駐在7年半の経験を通じ、個人の力で解くスタイルからチームで価値を創出する体制へと転換。\n・グローバルデリバリーモデルの変革を推進し、組織全体での生産性向上を追求。\n・AIなどの最新技術をチーム運営に組み込み、次世代のリーダーシップの本質を探求。"
-  },
-  {
-    "title": "暗号解読リスクに揺れるビットコイン。専門家4社が示す、2027年の価格予測",
-    "link": "https://www.businessinsider.jp/article/2612-bitcoin-price-outlook-2027-crypto-security-ai-encryption-risks/",
-    "source": "Business Insider Japan",
-    "published": "Thu, 24 Dec 2026 07:30:00 GMT",
-    "summary": "ビットコイン（Bitcoin）にとって2026年は散々な年となっており、暗号化に対するAIの脅威が引き続き大きく立ちはだかる中、最大の暗号資産の価格は低迷が続く可能性があります。",
-    "image": "https://media.loom-app.com/loom/2026/12/22/fafe150a-77b0-4e42-8d73-445cdfa5cb2e/original.jpg?w=1200",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・AIによる暗号解読リスクが懸念され、ビットコインの価格低迷が継続する見通し。\n・2026年は厳しい市場環境が続き、2027年に向けた今後の動向に注目が集まっている。\n・専門家4社が予測する将来的な価格シナリオが議論の焦点となっている。"
-  },
-  {
-    "title": "8カ国20人のリーダーは、なぜ芥川龍之介の『藪の中』を議論したのか。ミネルバ大学が手がける「講義のない」リーダー教育",
-    "link": "https://www.businessinsider.jp/article/2612-world-wise-executive-leadership/",
-    "source": "Business Insider Japan",
-    "published": "Thu, 24 Dec 2026 02:00:00 GMT",
-    "summary": "日本財団の支援を受けて2026年に開講されたミネルバ大学のエグゼクティブ向けプログラム。8カ国20人の経営層が参加し、AI時代におけるリーダーシップのあり方や意思決定力をオンラインと対面セッションで学ぶ。",
-    "image": "https://media.loom-app.com/loom/2026/12/15/2b99f45d-e836-4f4b-be66-28e2d62b9b42/original.jpg?w=1200",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・日本財団とミネルバ大学が、経営層向けリーダー教育プログラムを2026年に開講。\n・8カ国20人のリーダーが『藪の中』などの文学を通じて、AI時代の意思決定力を鍛える。\n・オンラインと対面を組み合わせ、「講義のない」対話中心の形式でリーダーシップを磨く。"
-  },
-  {
-    "title": "中国AI企業へデータ販売、米スタートアップに厳しい視線⋯連邦議会で規制導入の動き",
-    "link": "https://www.businessinsider.jp/article/2612-us-ai-training-firms-face-scrutiny-for-deals-china/",
-    "source": "Business Insider Japan",
-    "published": "Thu, 24 Dec 2026 01:30:00 GMT",
-    "summary": "アメリカの有力スタートアップが、AIのトレーニングに欠かせない学習用データを中国企業に販売している問題。最近になって共和・民主両党の連邦議会議員の間で懸念が高まり、販売規制が導入される可能性も出てきました。",
-    "image": "https://media.loom-app.com/loom/2026/12/07/47584cf3-4ca5-4c41-90d3-be66ff9e2e2b/original.jpg?w=1200",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・米AIスタートアップが学習用データを中国企業に販売している問題が浮上。\n・米連邦議会で超党派の懸念が強まり、データ販売への規制導入が検討されている。\n・AI技術の流出を防ぐため、企業間取引に厳しい視線が向けられている。"
-  },
-  {
-    "title": "アンドリュー・ガーフィールド、サム・アルトマン役を演じて「大切なもの」への愛を再確認したと語る",
-    "link": "https://www.businessinsider.jp/article/2612-andrew-garfield-artificial-sam-altman/",
-    "source": "Business Insider Japan",
-    "published": "Wed, 23 Dec 2026 22:45:00 GMT",
-    "summary": "俳優のアンドリュー・ガーフィールド氏は、OpenAIのサム・アルトマンCEO役を演じたことで、本当に大切なものが何かに気づいたと語った。\nなかでも注目すべきは、「意味」そのものという概念だ。\n「人生への情熱が、改めて湧き上がりました」と、ガーフィールド氏は映画での役柄について振り返った。",
-    "image": "https://media.loom-app.com/loom/2026/12/23/c7123085-1f0c-4a54-aa2f-ab49f86f3b73/original.jpg?w=1200",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・俳優のアンドリュー・ガーフィールドが、サム・アルトマンCEO役を演じ「人生の意味」や「大切なもの」を再考した。\n・役作りを通じて自身の人生への情熱が再燃したと明かした。"
-  },
-  {
-    "title": "ARTEMIS でAIエージェントによるAndroid端末の操作を試す",
-    "link": "https://note.com/npaka/n/n59b51850dde4",
-    "source": "note (npaka)",
-    "published": "Thu, 24 Dec 2026 16:23:17 +0900",
-    "summary": "<p id=\"78ea2b7c-2656-4f45-bdf2-074b68cdb09c\" name=\"78ea2b7c-2656-4f45-bdf2-074b68cdb09c\">Googleの「ARTEMIS」を使って、AIエージェントによるAndroid端末の操作を試したのでまとめました。</p><br /><br /><a href=\"https://note.com/npaka/n/n59b51850dde4\">続きをみる</a>",
-    "image": "https://assets.st-note.com/production/uploads/images/354838354/rectangle_large_type_2_e39026f0985e08a4454e2cf2217194dd.png?width=800",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・GoogleのAIエージェント技術「ARTEMIS」によるAndroid端末の自動操作を検証。\n・AIがユーザーの代わりにアプリ操作などを実行する仕組みを解説。\n・モバイル端末におけるAIエージェントの活用可能性と技術動向を提示。"
-  },
-  {
-    "title": "OpenAI Sound Generation の概要 - ChatGPT・Codexの音声生成機能",
-    "link": "https://note.com/npaka/n/ndddb8f040bbe",
-    "source": "note (npaka)",
-    "published": "Thu, 24 Dec 2026 11:07:00 +0900",
-    "summary": "<p id=\"343b9655-bf4f-4539-ab36-035c896fc2b8\" name=\"343b9655-bf4f-4539-ab36-035c896fc2b8\">「OpenAI」の「Sound Generation」の概要についてまとめました。</p><br /><br /><a href=\"https://note.com/npaka/n/ndddb8f040bbe\">続きをみる</a>",
-    "image": "https://assets.st-note.com/production/uploads/images/354725363/rectangle_large_type_2_922b55736839fd87935a7048020e9ce9.png?width=800",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・OpenAIが開発する「Sound Generation」は、AIによる音声・音響生成技術。\n・ChatGPTやCodex等のAIモデルと連携し、テキストから音声を生成することが可能。\n・AIによる高度な音生成の仕組みと、その活用方法に関する概要。"
-  },
-  {
-    "title": "「JEPAを完全に解決した」とは？ − 真のマルチモーダルへの道",
-    "link": "https://note.com/npaka/n/n9b6759d595b4",
-    "source": "note (npaka)",
-    "published": "Thu, 24 Dec 2026 07:11:31 +0900",
-    "summary": "<p id=\"f3acac69-2d3e-467e-87e3-ef59fed311f1\" name=\"f3acac69-2d3e-467e-87e3-ef59fed311f1\">「JEPAを完全に解決した」という発言が話題になっています。JEPAの仕組みとAIの進化にもたらす可能性、そして「真のマルチモーダル」についてまとめました。</p><br /><br /><a href=\"https://note.com/npaka/n/n9b6759d595b4\">続きをみる</a>",
-    "image": "https://assets.st-note.com/production/uploads/images/354622985/rectangle_large_type_2_59b868c6796f49594b78f6139464e1d9.png?width=800",
-    "fetched_at": "2026-12-24 17:10:28",
-    "ja_summary": "・AIモデル「JEPA」の課題解決が話題となっており、次世代AIの重要技術として注目されている。\n・JEPAの仕組みが進化することで、画像やテキストをより高度に統合・理解する「真のマルチモーダル」の実現が近づく。\n・AIが人間のように世界を認識・学習する新たなアプローチとして、今後のAI開発の転換点となる可能性がある。"
-  },
-  {
-    "title": "SB OAI JapanとSB C＆S、「Patching as a Service」の再販で協業",
-    "link": "https://japan.zdnet.com/article/35256947/",
-    "source": "ZDNET Japan",
-    "published": "",
-    "summary": "SB OAI JapanとSB C＆Sは、SB OAI Japanが提供するサイバーセキュリティ対策サービス「Patching as a Service（PaaS）」の診断メニューの再販に向けた協業について、基本合意書を結んだと発表した。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35256947/\"><img src=\"https://japan.zdnet.com/storage/2026/07/29/ad58fe90bd9c75fed2144e8ec1ba0a4b/t/184/138/d/270729_security_as_1280_1793148141.jpeg\" /></a>",
-    "image": "https://japan.zdnet.com/storage/2026/07/29/ad58fe90bd9c75fed2144e8ec1ba0a4b/t/184/138/d/270729_security_as_1280_1793148141.jpeg",
-    "fetched_at": "2026-12-24 17:10:31",
-    "ja_summary": "SB OAI JapanとSB C&Sが、セキュリティ対策サービス「Patching as a Service」の再販で協業。\nSB C&Sの販路を活用し、同サービスの診断メニューを広く提供する。\n企業のサイバーセキュリティ強化に向けた販売体制を両社で構築する。"
-  },
-  {
-    "title": "AI攻撃の加速と情シス集中、広がる企業の防御格差--バラクーダ調査",
-    "link": "https://japan.zdnet.com/article/35256884/",
-    "source": "ZDNET Japan",
-    "published": "",
-    "summary": "バラクーダネットワークスジャパンは、サイバーセキュリティのスキル不足に関する調査結果と、2027年のサイバーセキュリティおよびフィッシング脅威の予測を解説する説明会を開催した。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35256884/\"><img src=\"https://japan.zdnet.com/storage/2026/05/21/8e7e15f707c53bc6938fba86578c9c55/t/184/138/d/260521_engineer_as_1280_1083675766.jpg\" /></a>",
-    "image": "https://japan.zdnet.com/storage/2026/05/21/8e7e15f707c53bc6938fba86578c9c55/t/184/138/d/260521_engineer_as_1280_1083675766.jpg",
-    "fetched_at": "2026-12-24 17:10:31",
-    "ja_summary": "・AIを活用したサイバー攻撃が加速する一方、多くの企業で専門スキルを持つ人材が不足している。\n・情報システム部門への負担が集中しており、企業間のセキュリティ対策格差が拡大している。\n・2027年に向け、高度化するフィッシング脅威への備えが急務となっている。"
-  },
-  {
-    "title": "AI時代のSIerの役割と価値とは--日鉄ソリューションズ社長に聞いてみた",
-    "link": "https://japan.zdnet.com/article/35256889/",
-    "source": "ZDNET Japan",
-    "published": "",
-    "summary": "AIを活用したソフトウェア開発の自動化などからシステムインテグレーター（SIer）の存在意義が問われている。日鉄ソリューションズの取り組みを通じてAI時代のSIerの役割と価値について考察したい。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35256889/\"><img src=\"https://japan.zdnet.com/storage/2026/12/23/7d1ca3ff8af17787348fa05caf468e0b/t/184/138/d/20261224_matsuoka_opinion_1280x960.jpg\" /></a>",
-    "image": "https://japan.zdnet.com/storage/2026/12/23/7d1ca3ff8af17787348fa05caf468e0b/t/184/138/d/20261224_matsuoka_opinion_1280x960.jpg",
-    "fetched_at": "2026-12-24 17:10:31",
-    "ja_summary": "AIの普及による開発自動化でSIerの存在意義が問われる中、日鉄ソリューションズの取り組みを基にこれからの役割を考察。\n単なるシステム構築に留まらず、AI時代に求められる新たな価値創造の重要性を解説。"
-  },
-  {
-    "title": "無料のAIツールで声を複製--家族に「詐欺電話」をかけてみた結果は",
-    "link": "https://japan.zdnet.com/article/35255952/",
-    "source": "ZDNET Japan",
-    "published": "",
-    "summary": "ソーシャルメディアへの投稿が詐欺師に必要な音声データを提供してしまう可能性がある。あなたの大切な人は、偽物を聞き分けられるだろうか。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35255952/\"><img src=\"https://japan.zdnet.com/storage/2026/12/07/053f04f979dca4afcf41627de3b03742/t/184/138/d/large-GettyImages-2152678836.jpg\" /></a>",
-    "image": "https://japan.zdnet.com/storage/2026/12/07/053f04f979dca4afcf41627de3b03742/t/184/138/d/large-GettyImages-2152678836.jpg",
-    "fetched_at": "2026-12-24 17:10:31",
-    "ja_summary": "・SNSの音声データからAIで本人そっくりの声を複製する詐欺が急増している。\n・家族の声であっても、精巧な偽物を見分けることは困難になりつつある。\n・自身の音声データを公開する際は、悪用されるリスクに十分注意が必要。"
-  },
-  {
-    "title": "共創事業を展開するdotD、AIが変える経営会議のあり方を提案",
-    "link": "https://japan.zdnet.com/article/35256791/",
-    "source": "ZDNET Japan",
-    "published": "",
-    "summary": "事業創造ファームを標ぼうするdotDは2月から社内業務のAI化を本格的に着手し、376の業務を洗い出し、AIに任せたり、効率化したりできると判断した136の業務について、それぞれ専用のAIエージェントを開発した。<br clear=\"left\" /><a href=\"https://japan.zdnet.com/article/35256791/\"><img src=\"https://japan.zdnet.com/storage/2026/12/22/3b051503dfcab2c5d814401cf0ab4f64/t/184/138/d/20261218_okame_1280x960.jpg\" /></a>",
-    "image": "https://japan.zdnet.com/storage/2026/12/22/3b051503dfcab2c5d814401cf0ab4f64/t/184/138/d/20261218_okame_1280x960.jpg",
-    "fetched_at": "2026-12-24 17:10:31",
-    "ja_summary": "・事業創造ファームdotDが、社内業務のAI化を本格始動。\n・全376業務を精査し、そのうち136業務を効率化する専用AIエージェントを開発。\n・AI活用により経営会議をはじめとする社内業務のあり方を刷新する。"
-  },
-  {
-    "title": "国産プロセッサ「FUJITSU-MONAKA」でGoogleのクラウドとAIを動かす検証へ、富士通がGoogle Cloudと合意　ネットから切り離した環境向け、2027年内の提供を目指す",
-    "link": "https://www.techno-edge.net/article/2026/12/24/6149.html",
-    "source": "TechnoEdge",
-    "published": "Thu, 24 Dec 2026 15:59:37 +0900",
-    "summary": "富士通が、国産の次世代プロセッサ「FUJITSU-MONAKA」を「Google Distributed Cloud エアギャップ」の稼働基盤として使うための適合性評価で、Google Cloudと合意しました。インターネットから切り離した環境向けで、再販契約も締結し、2027年内の提供体制を目指します。",
-    "image": "https://www.techno-edge.net/imgs/rss/37305.jpg",
-    "fetched_at": "2026-12-24 17:10:32",
-    "ja_summary": "・富士通とGoogle Cloudが提携し、国産プロセッサ「FUJITSU-MONAKA」をクラウド基盤に採用する検証を開始。\n・ネットから遮断された高セキュリティな環境でのAI活用やクラウド運用をターゲットとする。\n・2027年内のサービス提供開始を目指し、富士通が再販を行う体制を構築する。"
-  },
-  {
-    "title": "メルカリが商品データのAI処理をGPUからTPUへ移行、「毎秒2万クエリ超ならTPU」と使い分け",
-    "link": "https://www.techno-edge.net/article/2026/12/24/6148.html",
-    "source": "TechnoEdge",
-    "published": "Thu, 24 Dec 2026 15:54:55 +0900",
-    "summary": "メルカリが、商品データをAI検索用の数値に変換する処理をGPUからGoogleの「TPU」へ移行しました。毎秒約2万クエリを超える処理はTPU、それ以下はGPUやCPUと使い分け、バッチ処理コストは約9％下がったとしています。",
-    "image": "https://www.techno-edge.net/imgs/rss/37307.png",
-    "fetched_at": "2026-12-24 17:10:32",
-    "ja_summary": "・メルカリが商品データのAI処理基盤をGPUからGoogleの「TPU」へ移行。\n・処理量に応じて毎秒2万クエリを境界にTPUとGPU/CPUを使い分け。\n・最適化により、バッチ処理コストを約9％削減することに成功。"
-  },
-  {
-    "title": "OpenAI、Intel搭載MacでのChatGPTアプリとCodexのサポートを2027年1月15日に終了　既存のアプリは無効化せず、Web版は継続",
-    "link": "https://www.techno-edge.net/article/2026/12/24/6147.html",
-    "source": "TechnoEdge",
-    "published": "Thu, 24 Dec 2026 15:46:59 +0900",
-    "summary": "OpenAIが、Intel搭載MacでのChatGPTデスクトップアプリ、Codex CLI、Codex IDE拡張機能の公式サポートを2027年1月15日に終了します。既存のインストールは無効化せず、Web版のChatGPTは引き続き利用できます。",
-    "image": "https://www.techno-edge.net/imgs/rss/37298.png",
-    "fetched_at": "2026-12-24 17:10:32",
-    "ja_summary": "・OpenAIは2027年1月15日をもって、Intel搭載MacでのChatGPTアプリ等のサポートを終了する。\n・既存アプリは今後も利用可能で、Web版ChatGPTも引き続き使用できる。\n・今回の変更はあくまで公式サポートの終了であり、サービスの完全な停止ではない。"
-  },
-  {
-    "title": "Skydiveの隙間を埋めてMuseも呼び出せる自作音声フロントエンド「SkyOne」の要素技術解説。OCRと3B/26Bモデル、位置当て専用モデル、空中マウスまで（CloseBox）",
-    "link": "https://www.techno-edge.net/article/2026/12/24/6144.html",
-    "source": "TechnoEdge",
-    "published": "Thu, 24 Dec 2026 12:26:35 +0900",
-    "summary": "前回、Museに自作MV制作システムを任せた記事の中で、現在開発中のSkyOneに触れました。Skydiveの利用枠の隙間を埋めるために作り始めた、声と手でMacを操作し、複数のAIエージェントを使い分ける入口です。",
-    "image": "https://www.techno-edge.net/imgs/rss/37293.jpg",
-    "fetched_at": "2026-12-24 17:10:32",
-    "ja_summary": "・「SkyOne」は、声と手でMacを操作し、複数のAIエージェントを使い分けるための自作音声フロントエンド。\n・Skydiveの利用枠を補完し、OCRや特定モデル、空中マウス等の技術を組み合わせて操作性を向上。\n・AIエージェントを効率的に呼び出し、制御する統合インターフェースとして開発中。"
   }
 ]
